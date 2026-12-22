@@ -5,546 +5,1058 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Tokyo Games | O Universo Criativo de Cauã</title>
-<meta name="description" content="Tokyo Games: o universo de Cauã. Roblox, games, vídeos, programação, mangás e histórias originais.">
+<title>TOKYO GAMES | Jogar, Criar, Imaginar</title>
+
+<meta name="description" content="Entre no universo Tokyo Games: Roblox, dicas de jogos, tecnologia, criatividade, mangás e aventuras criadas por Cauã.">
 <meta name="theme-color" content="#101010">
+<meta name="robots" content="index, follow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --red:#e50920;
-  --red2:#ff354a;
-  --black:#101010;
-  --card:#1d1d1d;
-  --white:#fff;
-  --gray:#c4c4c4;
+  --red: #e50920;
+  --red-light: #ff354a;
+  --black: #101010;
+  --dark: #151515;
+  --card: #1d1d1d;
+  --card-light: #252525;
+  --white: #fff;
+  --gray: #bdbdbd;
+  --border: #343434;
+  --max: 1180px;
 }
 
 * {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  font-family:Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-html { scroll-behavior:smooth; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
 body {
-  background:var(--black);
-  color:var(--white);
-  line-height:1.6;
-  overflow-x:hidden;
+  background: var(--black);
+  color: var(--white);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.65;
+  overflow-x: hidden;
 }
 
-a { color:inherit; text-decoration:none; }
-
-header {
-  background:#080808;
-  border-bottom:2px solid var(--red);
-  padding:16px 7%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  position:sticky;
-  top:0;
-  z-index:1000;
+body, button, a {
+  -webkit-tap-highlight-color: transparent;
 }
 
-.logo {
-  font-size:25px;
-  font-weight:900;
-  white-space:nowrap;
-}
-.logo span { color:var(--red); }
-
-nav {
-  display:flex;
-  align-items:center;
-  gap:20px;
+a {
+  color: inherit;
+  text-decoration: none;
 }
 
-nav a {
-  font-size:12px;
-  font-weight:bold;
-  transition:.3s;
+button {
+  font: inherit;
 }
 
-nav a:hover { color:var(--red2); }
-
-.hero {
-  min-height:620px;
-  padding:80px 8%;
-  display:flex;
-  align-items:center;
-  background:
-  linear-gradient(90deg,rgba(0,0,0,.96),rgba(0,0,0,.7),rgba(0,0,0,.2)),
-  url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1800&q=85')
-  center/cover;
+img {
+  max-width: 100%;
+  display: block;
 }
 
-.hero-content { max-width:650px; }
-
-.tag {
-  display:inline-block;
-  background:var(--red);
-  padding:7px 15px;
-  border-radius:4px;
-  font-size:11px;
-  font-weight:bold;
-  letter-spacing:2px;
-  margin-bottom:22px;
+.container {
+  width: min(var(--max), 88%);
+  margin: auto;
 }
 
-.hero h1 {
-  font-size:clamp(43px,7vw,76px);
-  line-height:1.05;
-  font-weight:900;
+.eyebrow {
+  color: var(--red-light);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
 }
 
-.hero h1 span { color:var(--red2); }
+.section {
+  padding: 90px 0;
+}
 
-.hero p {
-  color:#ddd;
-  font-size:17px;
-  margin:22px 0 28px;
-  max-width:550px;
+.section-heading {
+  margin-bottom: 38px;
+}
+
+.section-heading h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(36px, 5vw, 52px);
+  line-height: 1.05;
+  text-transform: uppercase;
+  margin-top: 9px;
+}
+
+.section-heading p {
+  color: var(--gray);
+  margin-top: 12px;
+  max-width: 620px;
+  font-size: 14px;
+}
+
+.red {
+  color: var(--red-light);
 }
 
 .btn {
-  display:inline-block;
-  background:var(--red);
-  color:white;
-  padding:13px 22px;
-  border-radius:5px;
-  font-weight:bold;
-  font-size:13px;
-  transition:.3s;
-  border:1px solid var(--red);
-  cursor:pointer;
+  min-height: 48px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 22px;
+  border-radius: 5px;
+  background: var(--red);
+  color: white;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .5px;
+  border: 1px solid var(--red);
+  transition: .25s ease;
+  cursor: pointer;
+  text-align: center;
 }
 
 .btn:hover {
-  background:var(--red2);
-  transform:translateY(-3px);
+  background: var(--red-light);
+  border-color: var(--red-light);
+  transform: translateY(-3px);
 }
 
 .btn-outline {
-  background:transparent;
-  border-color:white;
-  margin-left:8px;
+  background: transparent;
+  border-color: #777;
 }
 
-.section { padding:75px 8%; }
-
-.section-title { margin-bottom:35px; }
-
-.section-title small {
-  color:var(--red2);
-  font-weight:bold;
-  letter-spacing:3px;
+.btn-outline:hover {
+  border-color: white;
+  background: #222;
 }
 
-.section-title h2 {
-  font-size:clamp(29px,4vw,42px);
-  margin-top:7px;
+header {
+  height: 76px;
+  background: rgba(8,8,8,.96);
+  border-bottom: 1px solid #393939;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(14px);
 }
 
-.section-title p {
-  color:var(--gray);
-  margin-top:8px;
+.header-inner {
+  width: min(var(--max), 90%);
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
-.cards {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:23px;
+.logo {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 29px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  white-space: nowrap;
 }
 
-.card {
-  background:var(--card);
-  border-radius:10px;
-  overflow:hidden;
-  border:1px solid #333;
-  transition:.3s;
+.logo span {
+  color: var(--red);
 }
 
-.card:hover {
-  transform:translateY(-6px);
-  border-color:var(--red);
+nav {
+  display: flex;
+  align-items: center;
+  gap: 23px;
 }
 
-.card img {
-  width:100%;
-  height:220px;
-  object-fit:cover;
-  display:block;
+nav a {
+  color: #ddd;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .7px;
+  transition: .2s;
 }
 
-.card-content { padding:23px; }
-
-.card-content small {
-  color:var(--red2);
-  font-weight:bold;
-  letter-spacing:2px;
+nav a:hover {
+  color: var(--red-light);
 }
 
-.card-content h3 {
-  font-size:22px;
-  margin:8px 0;
+.menu-toggle {
+  display: none;
+  background: transparent;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 5px;
+  padding: 8px 12px;
+  font-size: 20px;
+  cursor: pointer;
 }
 
-.card-content p {
-  color:var(--gray);
-  font-size:14px;
-  margin-bottom:18px;
+/* HERO */
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  background:
+    linear-gradient(90deg, #080808 0%, rgba(8,8,8,.94) 37%, rgba(8,8,8,.53) 100%),
+    url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1900&q=85')
+    center/cover no-repeat;
+  border-bottom: 3px solid var(--red);
 }
 
-.card-link {
-  color:var(--red2);
-  font-weight:bold;
-  font-size:13px;
+.hero-content {
+  width: min(var(--max), 88%);
+  margin: auto;
+  padding: 90px 0;
+  max-width: 1180px;
 }
 
-/* MANGÁ */
+.hero-tag {
+  display: inline-block;
+  background: var(--red);
+  padding: 7px 14px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(55px, 8vw, 100px);
+  font-weight: 900;
+  line-height: .91;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  max-width: 780px;
+}
+
+.hero h1 span {
+  color: var(--red-light);
+}
+
+.hero p {
+  max-width: 560px;
+  color: #d1d1d1;
+  font-size: 15px;
+  margin: 25px 0 30px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-bottom {
+  display: flex;
+  gap: 28px;
+  margin-top: 50px;
+  color: #aaa;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* DESTAQUES */
+
+.quick-links {
+  background: #171717;
+  border-bottom: 1px solid #303030;
+}
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+}
+
+.quick-item {
+  padding: 27px 15px;
+  border-right: 1px solid #333;
+  transition: .2s;
+}
+
+.quick-item:last-child {
+  border: 0;
+}
+
+.quick-item:hover {
+  background: #222;
+}
+
+.quick-item strong {
+  display: block;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 21px;
+  text-transform: uppercase;
+}
+
+.quick-item span {
+  color: #aaa;
+  font-size: 11px;
+}
+
+/* ROBLOX */
+
+.roblox-section {
+  background: #111;
+}
+
+.roblox-banner {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  border: 1px solid #393939;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #1b1b1b;
+}
+
+.roblox-image {
+  min-height: 370px;
+  background:
+    linear-gradient(0deg,rgba(0,0,0,.2),transparent),
+    url('https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=1100&q=85')
+    center/cover;
+}
+
+.roblox-info {
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.roblox-info h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(36px, 5vw, 57px);
+  line-height: 1;
+  text-transform: uppercase;
+  margin: 12px 0;
+}
+
+.roblox-info p {
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.roblox-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0 25px;
+  padding: 13px;
+  background: #262626;
+  border-radius: 7px;
+}
+
+.roblox-avatar {
+  width: 43px;
+  height: 43px;
+  background: var(--red);
+  border-radius: 7px;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  font-size: 19px;
+}
+
+.roblox-profile small {
+  display: block;
+  color: #aaa;
+  font-size: 10px;
+}
+
+.roblox-profile strong {
+  font-size: 13px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.feature-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 24px;
+  transition: .25s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--red);
+}
+
+.feature-number {
+  color: var(--red-light);
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.feature-card h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 25px;
+  margin: 8px 0;
+  text-transform: uppercase;
+}
+
+.feature-card p {
+  color: #aaa;
+  font-size: 12px;
+}
+
+/* DICAS */
+
+.tips-section {
+  background: #191919;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.tip-card {
+  background: #222;
+  border: 1px solid #383838;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: .25s;
+}
+
+.tip-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--red);
+}
+
+.tip-image {
+  height: 185px;
+  overflow: hidden;
+}
+
+.tip-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .4s;
+}
+
+.tip-card:hover .tip-image img {
+  transform: scale(1.05);
+}
+
+.tip-content {
+  padding: 22px;
+}
+
+.tip-category {
+  color: var(--red-light);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.tip-content h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 25px;
+  line-height: 1.1;
+  margin: 9px 0;
+  text-transform: uppercase;
+}
+
+.tip-content p {
+  color: #bbb;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.tip-label {
+  display: inline-block;
+  border: 1px solid #555;
+  color: #ccc;
+  border-radius: 3px;
+  padding: 5px 9px;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+/* YOUTUBE */
+
+.youtube-section {
+  background:
+    linear-gradient(90deg,rgba(0,0,0,.95),rgba(0,0,0,.76)),
+    url('https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=1600&q=85')
+    center/cover;
+}
+
+.youtube-box {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  padding: 65px 25px;
+  border: 1px solid #444;
+  background: rgba(12,12,12,.78);
+  border-radius: 12px;
+}
+
+.youtube-symbol {
+  width: 72px;
+  height: 52px;
+  background: var(--red);
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 22px;
+  font-size: 24px;
+}
+
+.youtube-box h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(34px,5vw,53px);
+  text-transform: uppercase;
+}
+
+.youtube-box p {
+  color: #ccc;
+  max-width: 570px;
+  margin: 14px auto 25px;
+  font-size: 14px;
+}
+
+/* TOKYO ZERO */
 
 .manga-section {
-  background:#171717;
-  padding:75px 8%;
+  background: #111;
 }
 
 .manga-cover {
-  display:grid;
-  grid-template-columns:1fr 1.15fr;
-  background:#090909;
-  border:2px solid var(--red);
-  border-radius:12px;
-  overflow:hidden;
-  margin-bottom:40px;
-}
-
-.manga-info {
-  padding:35px;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-}
-
-.manga-info small {
-  color:var(--red2);
-  font-weight:bold;
-  letter-spacing:3px;
-}
-
-.manga-info h2 {
-  font-size:clamp(40px,6vw,65px);
-  line-height:1;
-  margin:15px 0;
-}
-
-.manga-info h2 span { color:var(--red); }
-
-.manga-info p {
-  color:#ccc;
-  margin-bottom:20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #080808;
+  border: 1px solid #4b252a;
+  border-radius: 12px;
+  overflow: hidden;
 }
 
 .manga-art {
-  min-height:370px;
+  min-height: 490px;
   background:
-  linear-gradient(90deg,rgba(0,0,0,.2),transparent),
-  url('https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=1000&q=85')
-  center/cover;
+    linear-gradient(0deg,rgba(0,0,0,.1),rgba(0,0,0,.1)),
+    url('assets/tokyo-zero-capa.webp') center/cover no-repeat,
+    #222;
 }
 
-/* QUADRINHOS */
-
-.chapter-title {
-  text-align:center;
-  margin-bottom:25px;
+.manga-info {
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
-.chapter-title small {
-  color:var(--red2);
-  letter-spacing:3px;
-  font-weight:bold;
+.manga-info h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(55px,8vw,92px);
+  line-height: .85;
+  margin: 18px 0;
 }
 
-.chapter-title h3 {
-  font-size:30px;
-  margin-top:8px;
+.manga-info h2 span {
+  color: var(--red);
 }
 
-.comic {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:12px;
-  max-width:900px;
-  margin:auto;
+.manga-info h3 {
+  font-size: 13px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
 }
 
-.panel {
-  background:#f2f0ec;
-  color:#111;
-  min-height:260px;
-  position:relative;
-  overflow:hidden;
-  border:4px solid #080808;
-  display:flex;
-  flex-direction:column;
-  justify-content:space-between;
+.manga-info p {
+  color: #ccc;
+  font-size: 13px;
+  margin-bottom: 17px;
 }
 
-.panel-art {
-  flex:1;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:12px;
-  background:
-    radial-gradient(circle at 50% 40%,#555,#111 75%);
-  position:relative;
-  overflow:hidden;
+.manga-meta {
+  color: #aaa;
+  font-size: 11px;
+  margin-bottom: 23px;
 }
 
-.panel-art.red {
-  background:radial-gradient(circle at 50% 40%,#b51c2b,#160509 75%);
+/* LEITOR */
+
+.reader {
+  margin-top: 65px;
 }
 
-.panel-art.blue {
-  background:radial-gradient(circle at 50% 40%,#155c9d,#080d20 75%);
+.reader-heading {
+  text-align: center;
+  margin-bottom: 30px;
 }
 
-.character {
-  width:105px;
-  height:145px;
-  position:relative;
-  margin-top:35px;
+.reader-heading h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 37px;
+  text-transform: uppercase;
 }
 
-.character .hair {
-  width:90px;
-  height:65px;
-  position:absolute;
-  top:0;
-  left:8px;
-  background:#080808;
-  border-radius:50% 50% 35% 35%;
-  z-index:2;
-  clip-path:polygon(0 35%,10% 0,28% 22%,44% 0,55% 22%,75% 0,100% 35%,88% 75%,15% 80%);
+.reader-heading p {
+  color: #aaa;
+  font-size: 12px;
 }
 
-.character .face {
-  position:absolute;
-  width:65px;
-  height:76px;
-  top:28px;
-  left:20px;
-  border-radius:40% 40% 45% 45%;
-  background:#e9b18a;
-  border:2px solid #111;
+.reader-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
 }
 
-.character .face:after {
-  content:"";
-  position:absolute;
-  top:30px;
-  left:12px;
-  width:40px;
-  height:5px;
-  border-top:3px solid #111;
-  border-bottom:3px solid #111;
+.reader-controls button {
+  background: #292929;
+  color: white;
+  border: 1px solid #555;
+  padding: 10px 17px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 800;
 }
 
-.character .body {
-  position:absolute;
-  width:105px;
-  height:75px;
-  top:94px;
-  background:#111;
-  border-radius:30px 30px 0 0;
-  border-top:5px solid var(--red);
+.reader-controls button:disabled {
+  opacity: .35;
+  cursor: not-allowed;
 }
 
-.character .body:after {
-  content:"T";
-  color:var(--red);
-  font-size:27px;
-  font-weight:900;
-  position:absolute;
-  top:13px;
-  left:43px;
+.reader-page {
+  max-width: 800px;
+  margin: auto;
+  background: #eee;
+  color: #111;
+  border: 5px solid #333;
+  border-radius: 5px;
+  overflow: hidden;
 }
 
-.panel-text {
-  padding:13px;
-  background:white;
-  font-weight:bold;
-  font-size:14px;
-  text-align:center;
-  border-top:3px solid #111;
+.reader-page img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
-.speech {
-  position:absolute;
-  top:12px;
-  left:12px;
-  right:12px;
-  background:white;
-  border:2px solid #111;
-  border-radius:50%;
-  padding:12px;
-  text-align:center;
-  font-size:12px;
-  font-weight:bold;
-  z-index:5;
+.reader-caption {
+  text-align: center;
+  padding: 14px;
+  background: #f5f5f5;
+  color: #222;
+  font-weight: 800;
+  font-size: 12px;
 }
 
-.chapter-note {
-  text-align:center;
-  color:#aaa;
-  font-size:12px;
-  margin:20px 0 35px;
+.reader-notice {
+  text-align: center;
+  color: #888;
+  font-size: 11px;
+  margin-top: 15px;
+}
+
+/* COMUNIDADE */
+
+.community-section {
+  background: #1a1a1a;
+}
+
+.community-box {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 30px;
+  align-items: center;
+  background: #111;
+  padding: 42px;
+  border: 1px solid #3b3b3b;
+  border-left: 4px solid var(--red);
+  border-radius: 10px;
+}
+
+.community-box h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 39px;
+  text-transform: uppercase;
+}
+
+.community-box p {
+  color: #bbb;
+  font-size: 13px;
+  max-width: 650px;
+  margin-top: 10px;
+}
+
+.community-warning {
+  font-size: 10px !important;
+  color: #888 !important;
+  margin-top: 15px !important;
 }
 
 /* SOBRE */
 
-.about {
-  display:grid;
-  grid-template-columns:1fr 1.2fr;
-  gap:45px;
-  align-items:center;
-  background:#101010;
+.about-section {
+  background: #111;
 }
 
-.about-image img {
-  width:100%;
-  height:350px;
-  object-fit:cover;
-  border-radius:12px;
-  border:2px solid #482027;
+.about-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.about-visual {
+  min-height: 380px;
+  border-radius: 10px;
+  background:
+    linear-gradient(0deg,rgba(0,0,0,.35),transparent),
+    url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85')
+    center/cover;
+  border: 1px solid #4b252a;
 }
 
 .about-text h2 {
-  font-size:36px;
-  margin:10px 0 18px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 45px;
+  line-height: 1;
+  margin: 12px 0 20px;
 }
-
-.about-text h2 span { color:var(--red2); }
 
 .about-text p {
-  color:#ccc;
-  margin-bottom:13px;
+  color: #bbb;
+  font-size: 13px;
+  margin-bottom: 13px;
 }
 
-.stats {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:12px;
-  margin-top:22px;
+.about-stats {
+  display: flex;
+  gap: 15px;
+  margin-top: 24px;
 }
 
 .stat {
-  background:#222;
-  padding:17px;
-  border-left:3px solid var(--red);
-  border-radius:5px;
+  flex: 1;
+  background: #202020;
+  border-left: 3px solid var(--red);
+  padding: 15px;
+  border-radius: 4px;
 }
 
 .stat strong {
-  display:block;
-  color:var(--red2);
-  font-size:28px;
+  display: block;
+  font-family: 'Barlow Condensed', sans-serif;
+  color: var(--red-light);
+  font-size: 32px;
 }
 
 .stat span {
-  color:#ccc;
-  font-size:12px;
+  font-size: 9px;
+  color: #aaa;
+  font-weight: 800;
 }
 
-/* REDES */
-
-.social {
-  background:#181818;
-  padding:65px 8%;
-  text-align:center;
-}
-
-.social-grid {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:18px;
-  max-width:750px;
-  margin:30px auto 0;
-}
-
-.social-card {
-  background:#222;
-  padding:23px;
-  border:1px solid #383838;
-  border-radius:9px;
-  transition:.3s;
-}
-
-.social-card:hover {
-  border-color:var(--red);
-  transform:translateY(-4px);
-}
-
-.social-card h3 { margin-bottom:5px; }
-.social-card p { color:#bbb; font-size:13px; margin-bottom:15px; }
+/* RODAPÉ */
 
 footer {
-  padding:35px 8%;
-  text-align:center;
-  background:#070707;
-  border-top:2px solid var(--red);
+  background: #080808;
+  border-top: 2px solid var(--red);
+  padding: 45px 0 25px;
+  text-align: center;
 }
 
-footer h2 { font-size:27px; }
-footer h2 span { color:var(--red); }
-footer p { color:#aaa; font-size:13px; margin-top:8px; }
-footer small { display:block; color:#777; margin-top:22px; }
-
-@media(max-width:850px) {
-  header { flex-direction:column; gap:13px; }
-  nav { flex-wrap:wrap; justify-content:center; gap:13px; }
-  .cards { grid-template-columns:repeat(2,1fr); }
-  .about,.manga-cover { grid-template-columns:1fr; }
-  .manga-art { min-height:280px; }
+.footer-logo {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 34px;
+  font-weight: 900;
 }
 
-@media(max-width:550px) {
-  .hero { min-height:540px; padding:60px 6%; }
-  .section,.manga-section { padding:55px 6%; }
-  .cards { grid-template-columns:1fr; }
-  .comic { grid-template-columns:1fr; }
-  .panel { min-height:290px; }
-  .social-grid { grid-template-columns:1fr; }
-  .about-image img { height:260px; }
-  .about-text h2 { font-size:30px; }
-  .btn-outline { margin:8px 0 0; }
+.footer-logo span {
+  color: var(--red);
+}
+
+footer p {
+  color: #999;
+  font-size: 11px;
+  margin-top: 7px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 23px 0;
+}
+
+.footer-links a {
+  color: #aaa;
+  font-size: 10px;
+}
+
+.footer-links a:hover {
+  color: var(--red-light);
+}
+
+footer small {
+  display: block;
+  color: #666;
+  font-size: 10px;
+  border-top: 1px solid #292929;
+  padding-top: 20px;
+  margin-top: 20px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px) {
+  nav {
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 9px;
+  }
+
+  .roblox-banner,
+  .manga-cover,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .roblox-image {
+    min-height: 280px;
+  }
+
+  .manga-art {
+    min-height: 430px;
+    order: -1;
+  }
+
+  .about-visual {
+    min-height: 300px;
+  }
+}
+
+@media(max-width:680px) {
+  header {
+    height: 68px;
+  }
+
+  .header-inner {
+    width: 90%;
+  }
+
+  .logo {
+    font-size: 25px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    width: 100%;
+    background: #090909;
+    padding: 18px 5%;
+    border-bottom: 2px solid var(--red);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  nav a {
+    padding: 13px 5px;
+    border-bottom: 1px solid #292929;
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 590px;
+    background-position: 60% center;
+  }
+
+  .hero-content {
+    width: 88%;
+    padding: 65px 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(53px,14vw,76px);
+  }
+
+  .hero p {
+    font-size: 13px;
+  }
+
+  .hero-bottom {
+    gap: 13px;
+    flex-wrap: wrap;
+    font-size: 9px;
+  }
+
+  .section {
+    padding: 65px 0;
+  }
+
+  .quick-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .quick-item {
+    padding: 19px 13px;
+    border-bottom: 1px solid #333;
+  }
+
+  .quick-item:nth-child(2) {
+    border-right: 0;
+  }
+
+  .quick-item strong {
+    font-size: 19px;
+  }
+
+  .feature-grid,
+  .tips-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .roblox-info,
+  .manga-info {
+    padding: 27px 22px;
+  }
+
+  .roblox-image {
+    min-height: 220px;
+  }
+
+  .manga-art {
+    min-height: 350px;
+  }
+
+  .youtube-box {
+    padding: 45px 20px;
+  }
+
+  .community-box {
+    grid-template-columns: 1fr;
+    padding: 28px 22px;
+  }
+
+  .community-box h2 {
+    font-size: 33px;
+  }
+
+  .about-stats {
+    flex-direction: column;
+  }
+
+  .about-text h2 {
+    font-size: 39px;
+  }
+
+  .reader-page {
+    border-width: 3px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .container {
+    width: 90%;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<header>
-  <a class="logo" href="#inicio">TOKYO <span>GAMES</span></a>
+<!-- CONFIGURAÇÕES: EDITE OS LINKS AQUI -->
+<script>
+const TOKYO_CONFIG = {
+  roblox: "https://www.roblox.com/users/profile?username=cauapremion2020",
+  instagram: "https://www.instagram.com/stu_bs2012/",
+  youtube: "",
+  whatsapp: ""
+};
+</script>
 
-  <nav>
-    <a href="#inicio">INÍCIO</a>
-    <a href="#universo">UNIVERSO</a>
-    <a href="#games">GAMES</a>
-    <a href="#videos">VÍDEOS</a>
-    <a href="#mangas">MANGÁS</a>
-    <a href="#sobre">SOBRE MIM</a>
-  </nav>
+<header>
+  <div class="header-inner">
+
+    <a class="logo" href="#inicio">
+      TOKYO <span>GAMES</span>
+    </a>
+
+    <button class="menu-toggle"
+      id="menuToggle"
+      aria-label="Abrir menu"
+      aria-expanded="false">
+      ☰
+    </button>
+
+    <nav id="mainNav">
+      <a href="#inicio">INÍCIO</a>
+      <a href="#roblox">ROBLOX</a>
+      <a href="#dicas">GAME TIPS</a>
+      <a href="#youtube">YOUTUBE</a>
+      <a href="#manga">TOKYO ZERO</a>
+      <a href="#comunidade">COMUNIDADE</a>
+      <a href="#sobre">SOBRE</a>
+    </nav>
+
+  </div>
 </header>
 
-<!-- INÍCIO -->
+<main>
+
+<!-- HERO -->
 
 <section class="hero" id="inicio">
+
   <div class="hero-content">
-    <span class="tag">BEM-VINDO AO TOKYO GAMES</span>
+
+    <span class="hero-tag">BEM-VINDO AO MEU UNIVERSO</span>
 
     <h1>
       ONDE A<br>
@@ -553,169 +1065,400 @@ footer small { display:block; color:#777; margin-top:22px; }
     </h1>
 
     <p>
-      Games, mundos incríveis, personagens, histórias,
-      programação e ideias que não têm limites.
-      Este é o meu universo!
+      Games, mundos incríveis, desafios, personagens e histórias.
+      Entre no meu universo e descubra tudo que a criatividade
+      pode construir.
     </p>
 
-    <a href="#universo" class="btn">EXPLORAR MEU UNIVERSO</a>
-    <a href="#sobre" class="btn btn-outline">MINHA HISTÓRIA</a>
+    <div class="hero-actions">
+      <a href="#roblox" class="btn">EXPLORAR ROBLOX →</a>
+      <a href="#manga" class="btn btn-outline">CONHECER TOKYO ZERO</a>
+    </div>
+
+    <div class="hero-bottom">
+      <span>JOGAR</span>
+      <span>•</span>
+      <span>CRIAR</span>
+      <span>•</span>
+      <span>IMAGINAR</span>
+    </div>
+
   </div>
+
 </section>
 
-<!-- UNIVERSO -->
+<!-- ATALHOS -->
 
-<section class="section" id="universo">
-  <div class="section-title">
-    <small>EXPLORE</small>
-    <h2>Meu universo criativo</h2>
-    <p>Games, vídeos e histórias que nascem da imaginação.</p>
-  </div>
+<section class="quick-links">
+  <div class="container quick-grid">
 
-  <div class="cards">
+    <a class="quick-item" href="#roblox">
+      <strong>01 / ROBLOX</strong>
+      <span>Meu universo de jogos</span>
+    </a>
 
-    <article class="card" id="games">
-      <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=900&q=85"
-      alt="Universo de videogames">
+    <a class="quick-item" href="#dicas">
+      <strong>02 / GAME TIPS</strong>
+      <span>Dicas e descobertas</span>
+    </a>
 
-      <div class="card-content">
-        <small>01 / ROBLOX</small>
-        <h3>Universo dos Games</h3>
-        <p>Jogos, desafios, experiências e aventuras no Roblox e em outros mundos digitais.</p>
-        <a class="card-link" href="https://www.roblox.com/users/profile?username=cauapremion2020" target="_blank" rel="noopener">ACESSAR ROBLOX →</a>
-      </div>
-    </article>
+    <a class="quick-item" href="#youtube">
+      <strong>03 / YOUTUBE</strong>
+      <span>Minhas aventuras</span>
+    </a>
 
-    <article class="card" id="videos">
-      <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=900&q=85"
-      alt="Criação de vídeos e games">
-
-      <div class="card-content">
-        <small>02 / CRIAÇÃO</small>
-        <h3>Meu Espaço de Vídeos</h3>
-        <p>Gameplays, desafios, experiências e conteúdos criados com muita criatividade.</p>
-        <a class="card-link" href="https://www.instagram.com/stu_bs2012/" target="_blank" rel="noopener">ACOMPANHAR →</a>
-      </div>
-    </article>
-
-    <article class="card" id="mangas">
-      <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=85"
-      alt="Mangás e histórias em quadrinhos">
-
-      <div class="card-content">
-        <small>03 / MANGÁS</small>
-        <h3>Tokyo Manga World</h3>
-        <p>Personagens, aventuras, mistérios e histórias originais criadas para este universo.</p>
-        <a class="card-link" href="#meu-manga">LER MEU MANGÁ →</a>
-      </div>
-    </article>
+    <a class="quick-item" href="#manga">
+      <strong>04 / MANGÁ</strong>
+      <span>Uma história original</span>
+    </a>
 
   </div>
 </section>
 
-<!-- MANGÁ ORIGINAL -->
+<!-- ROBLOX -->
 
-<section class="manga-section" id="meu-manga">
+<section class="section roblox-section" id="roblox">
+  <div class="container">
 
-  <div class="section-title">
-    <small>UMA CRIAÇÃO ORIGINAL TOKYO GAMES</small>
-    <h2>Meu universo de mangás</h2>
-    <p>Uma história criada especialmente para este espaço.</p>
+    <div class="section-heading">
+      <span class="eyebrow">MEU MUNDO DE JOGOS</span>
+      <h2>UNIVERSO <span class="red">ROBLOX</span></h2>
+      <p>
+        Aventuras, experiências, desafios e descobertas.
+        O Roblox é um dos grandes espaços de diversão do Tokyo Games.
+      </p>
+    </div>
+
+    <div class="roblox-banner">
+
+      <div class="roblox-image"
+        role="img"
+        aria-label="Imagem temática de videogames">
+      </div>
+
+      <div class="roblox-info">
+
+        <span class="eyebrow">PLAYER PROFILE</span>
+
+        <h3>VAMOS JOGAR?</h3>
+
+        <p>
+          Conheça meu perfil, descubra os jogos que estou explorando
+          e acompanhe minhas aventuras dentro do Roblox.
+        </p>
+
+        <div class="roblox-profile">
+          <div class="roblox-avatar">C</div>
+          <div>
+            <small>PERFIL ROBLOX</small>
+            <strong>cauapremion2020</strong>
+          </div>
+        </div>
+
+        <a class="btn external-link"
+          data-link="roblox"
+          href="https://www.roblox.com/users/profile?username=cauapremion2020"
+          target="_blank" rel="noopener noreferrer">
+          ENTRAR NO MEU ROBLOX →
+        </a>
+
+      </div>
+
+    </div>
+
+    <div class="feature-grid">
+
+      <article class="feature-card">
+        <span class="feature-number">01 / EXPERIÊNCIAS</span>
+        <h3>Jogos e aventuras</h3>
+        <p>
+          Um espaço para compartilhar experiências,
+          descobrir mundos e conhecer novos desafios.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <span class="feature-number">02 / DESCOBERTAS</span>
+        <h3>Jogos favoritos</h3>
+        <p>
+          Aqui poderão aparecer os jogos favoritos,
+          novidades e experiências interessantes.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <span class="feature-number">03 / NOVIDADES</span>
+        <h3>Novas aventuras</h3>
+        <p>
+          Uma área preparada para futuras descobertas,
+          recomendações e atualizações.
+        </p>
+      </article>
+
+    </div>
+
   </div>
+</section>
 
-  <div class="manga-cover">
+<!-- GAME TIPS -->
 
-    <div class="manga-info">
-      <small>TOKYO ORIGINAL STORY</small>
+<section class="section tips-section" id="dicas">
+  <div class="container">
 
-      <h2>TOKYO<br><span>ZERO</span></h2>
+    <div class="section-heading">
+      <span class="eyebrow">APRENDA • EXPLORE • DESCUBRA</span>
+      <h2>GAME TIPS — <span class="red">DICAS PARA JOGAR MELHOR</span></h2>
+      <p>
+        Ideias, estratégias e curiosidades para explorar
+        os jogos com mais conhecimento e criatividade.
+      </p>
+    </div>
 
-      <h3>O DESPERTAR</h3>
+    <div class="tips-grid">
+
+      <article class="tip-card">
+        <div class="tip-image">
+          <img
+            src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=800&q=80"
+            alt="Controle de videogame"
+            loading="lazy">
+        </div>
+        <div class="tip-content">
+          <span class="tip-category">ROBLOX</span>
+          <h3>Explore antes de começar</h3>
+          <p>
+            Observe o mapa, conheça os objetivos e entenda
+            as regras antes de iniciar uma experiência.
+          </p>
+          <span class="tip-label">DICA PARA INICIANTES</span>
+        </div>
+      </article>
+
+      <article class="tip-card">
+        <div class="tip-image">
+          <img
+            src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=80"
+            alt="Ambiente gamer"
+            loading="lazy">
+        </div>
+        <div class="tip-content">
+          <span class="tip-category">ESTRATÉGIA</span>
+          <h3>Aprenda com cada partida</h3>
+          <p>
+            Analise o que funcionou, identifique dificuldades
+            e experimente novas maneiras de jogar.
+          </p>
+          <span class="tip-label">EVOLUÇÃO NO JOGO</span>
+        </div>
+      </article>
+
+      <article class="tip-card">
+        <div class="tip-image">
+          <img
+            src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80"
+            alt="Computadores e tecnologia gamer"
+            loading="lazy">
+        </div>
+        <div class="tip-content">
+          <span class="tip-category">SEGURANÇA</span>
+          <h3>Proteja sua conta</h3>
+          <p>
+            Use uma senha forte, não compartilhe seus dados
+            e evite links suspeitos que prometem recompensas.
+          </p>
+          <span class="tip-label">JOGAR COM SEGURANÇA</span>
+        </div>
+      </article>
+
+    </div>
+
+    <p style="color:#888;font-size:11px;margin-top:22px;">
+      Dicas gerais de orientação. Informações específicas de cada jogo
+      deverão ser verificadas antes da publicação.
+    </p>
+
+  </div>
+</section>
+
+<!-- YOUTUBE -->
+
+<section class="section youtube-section" id="youtube">
+
+  <div class="container">
+
+    <div class="youtube-box">
+
+      <div class="youtube-symbol" aria-hidden="true">▶</div>
+
+      <span class="eyebrow">CONTEÚDO GAMER</span>
+
+      <h2>MEU UNIVERSO NO <span class="red">YOUTUBE</span></h2>
 
       <p>
-        Em uma cidade onde mundos digitais e realidade
-        começam a se misturar, um jovem descobre um portal
-        misterioso. Agora, sua criatividade será sua maior
-        força para enfrentar o desconhecido.
+        Gameplays, aventuras, descobertas e conteúdos do universo gamer.
+        Acompanhe minhas criações e venha fazer parte dessa jornada!
       </p>
 
-      <p><strong>Gênero:</strong> Aventura • Ação • Mistério • Fantasia</p>
+      <a href="#youtube"
+        class="btn external-link"
+        data-link="youtube"
+        aria-label="Acessar canal do YouTube">
+        ACOMPANHAR NO YOUTUBE →
+      </a>
 
-      <a href="#capitulo1" class="btn">LER CAPÍTULO 1 →</a>
-    </div>
+      <p style="font-size:10px;margin-top:17px;color:#888;">
+        Você será direcionado para o canal oficial.
+      </p>
 
-    <div class="manga-art"
-      role="img"
-      aria-label="Ilustração temática de mangá e universo japonês">
     </div>
 
   </div>
 
-  <!-- CAPÍTULO 1 -->
+</section>
 
-  <div id="capitulo1">
+<!-- MANGÁ -->
 
-    <div class="chapter-title">
-      <small>TOKYO ZERO — CAPÍTULO 01</small>
-      <h3>O PORTAL DAS POSSIBILIDADES</h3>
-      <p>Uma nova aventura está prestes a começar.</p>
+<section class="section manga-section" id="manga">
+
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">UMA CRIAÇÃO ORIGINAL</span>
+      <h2>ENTRE NO UNIVERSO <span class="red">TOKYO ZERO</span></h2>
+      <p>
+        Uma aventura de mistério, tecnologia, fantasia e imaginação.
+      </p>
     </div>
 
-    <div class="comic">
+    <div class="manga-cover">
 
-      <article class="panel">
-        <div class="panel-art">
-          <div class="speech">Mais um dia... mais uma ideia!</div>
-          <div class="character">
-            <div class="hair"></div>
-            <div class="face"></div>
-            <div class="body"></div>
-          </div>
-        </div>
-        <div class="panel-text">
-          Kaito adorava criar mundos, jogos e histórias.
-        </div>
-      </article>
+      <div class="manga-art"
+        role="img"
+        aria-label="Arte de capa original de Tokyo Zero">
+      </div>
 
-      <article class="panel">
-        <div class="panel-art blue">
-          <div class="speech">O que é AQUILO?!</div>
-          <div style="font-size:95px;color:#62dcff;text-shadow:0 0 25px #00bfff;">◉</div>
-        </div>
-        <div class="panel-text">
-          Certa noite, uma luz misteriosa apareceu em sua tela.
-        </div>
-      </article>
+      <div class="manga-info">
 
-      <article class="panel">
-        <div class="panel-art red">
-          <div class="speech">Kaito... sua imaginação abriu a passagem.</div>
-          <div style="font-size:90px;color:white;text-shadow:0 0 25px red;">✦</div>
-        </div>
-        <div class="panel-text">
-          Uma voz desconhecida surgiu do outro lado do portal.
-        </div>
-      </article>
+        <span class="eyebrow">TOKYO ORIGINAL STORY</span>
 
-      <article class="panel">
-        <div class="panel-art">
-          <div class="speech">Então... vamos descobrir o que existe lá!</div>
-          <div class="character">
-            <div class="hair"></div>
-            <div class="face"></div>
-            <div class="body"></div>
-          </div>
+        <h2>TOKYO<br><span>ZERO</span></h2>
+
+        <h3>O DESPERTAR</h3>
+
+        <p>
+          Em uma noite aparentemente comum, Kaito encontra
+          uma anomalia digital em seu computador.
+        </p>
+
+        <p>
+          Uma passagem misteriosa conecta sua realidade
+          a uma cidade chamada Tokyo Zero, onde ideias
+          podem se transformar em experiências reais.
+        </p>
+
+        <p>
+          Agora, ele precisará descobrir quem está tentando
+          controlar os mundos digitais antes que tudo desapareça.
+        </p>
+
+        <div class="manga-meta">
+          GÊNERO: AVENTURA • AÇÃO • MISTÉRIO • FANTASIA
         </div>
-        <div class="panel-text">
-          Sem saber o que encontraria, Kaito deu o primeiro passo.
-        </div>
-      </article>
+
+        <a href="#leitor" class="btn">LER CAPÍTULO 01 →</a>
+
+      </div>
 
     </div>
 
-    <p class="chapter-note">
-      FIM DO CAPÍTULO 01 — A AVENTURA ESTÁ APENAS COMEÇANDO.
-    </p>
+    <!-- LEITOR DE MANGÁ -->
+
+    <div class="reader" id="leitor">
+
+      <div class="reader-heading">
+        <span class="eyebrow">TOKYO ZERO</span>
+        <h3>CAPÍTULO 01</h3>
+        <p>O PORTAL DAS POSSIBILIDADES</p>
+      </div>
+
+      <div class="reader-controls">
+
+        <button id="prevPage" type="button" disabled>
+          ← ANTERIOR
+        </button>
+
+        <span id="pageCounter"
+          style="font-size:12px;color:#aaa;">
+          Página 1 de 6
+        </span>
+
+        <button id="nextPage" type="button">
+          PRÓXIMA →
+        </button>
+
+      </div>
+
+      <div class="reader-page">
+
+        <img
+          id="mangaPage"
+          src="assets/tokyo-zero-pagina-01.webp"
+          alt="Página 1 do mangá Tokyo Zero"
+          loading="lazy">
+
+        <div class="reader-caption" id="pageCaption">
+          O início de uma nova aventura.
+        </div>
+
+      </div>
+
+      <p class="reader-notice">
+        Para ler o capítulo completo, utilize os botões de navegação.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- COMUNIDADE -->
+
+<section class="section community-section" id="comunidade">
+
+  <div class="container">
+
+    <div class="community-box">
+
+      <div>
+
+        <span class="eyebrow">FAÇA PARTE DO UNIVERSO</span>
+
+        <h2>TOKYO GAMES COMMUNITY</h2>
+
+        <p>
+          Um espaço para quem curte games, Roblox, mangás,
+          novidades e boas conversas. Entre para acompanhar
+          as novidades e fazer parte da comunidade TOKYO GAMES.
+        </p>
+
+        <p class="community-warning">
+          Comunidade sujeita às regras de convivência.
+          Respeito e segurança em primeiro lugar.
+          Participação e administração com supervisão responsável.
+        </p>
+
+      </div>
+
+      <div>
+        <a href="#comunidade"
+          class="btn external-link"
+          data-link="whatsapp">
+          ENTRAR NA COMUNIDADE →
+        </a>
+      </div>
+
+    </div>
 
   </div>
 
@@ -723,104 +1466,238 @@ footer small { display:block; color:#777; margin-top:22px; }
 
 <!-- SOBRE CAUÃ -->
 
-<section class="section about" id="sobre">
+<section class="section about-section" id="sobre">
 
-  <div class="about-image">
-    <img
-      src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1000&q=85"
-      alt="Céu estrelado representando imaginação e possibilidades">
-  </div>
+  <div class="container about-grid">
 
-  <div class="about-text">
+    <div class="about-visual"
+      role="img"
+      aria-label="Céu estrelado representando imaginação e criatividade">
+    </div>
 
-    <small style="color:#ff354a;letter-spacing:3px;font-weight:bold;">
-      POR TRÁS DO TOKYO GAMES
-    </small>
+    <div class="about-text">
 
-    <h2>Prazer, eu sou o <span>Cauã!</span></h2>
+      <span class="eyebrow">POR TRÁS DO TOKYO GAMES</span>
 
-    <p>
-      Sou apaixonado por games, Roblox, tecnologia,
-      programação, criação de sites, vídeos, mangás
-      e tudo que envolve imaginação.
-    </p>
+      <h2>PRAZER, EU SOU O <span class="red">CAUÃ!</span></h2>
 
-    <p>
-      Minha trajetória teve desafios, mas aprendi que
-      eles não precisam definir o nosso futuro.
-      Transformei dificuldades em motivação e encontrei
-      na criatividade uma maneira de expressar minhas ideias.
-    </p>
+      <p>
+        Sou apaixonado por games, Roblox, tecnologia,
+        programação, criação de sites, vídeos, mangás
+        e tudo que envolve imaginação.
+      </p>
 
-    <p>
-      Mesmo ainda jovem, já desenvolvi mais de 30 projetos
-      digitais. E continuo aprendendo, experimentando
-      e criando coisas novas.
-    </p>
+      <p>
+        Minha trajetória teve desafios, mas aprendi que
+        eles não precisam definir o nosso futuro.
+        Transformei dificuldades em motivação e encontrei
+        na criatividade uma maneira de expressar minhas ideias.
+      </p>
 
-    <p><strong>Aqui, a imaginação não tem limites!</strong></p>
+      <p>
+        Mesmo ainda jovem, já desenvolvi mais de 30 projetos
+        digitais. E continuo aprendendo, experimentando
+        e criando coisas novas.
+      </p>
 
-    <div class="stats">
-      <div class="stat">
-        <strong>30+</strong>
-        <span>PROJETOS CRIADOS</span>
+      <p><strong>Aqui, a imaginação não tem limites!</strong></p>
+
+      <div class="about-stats">
+
+        <div class="stat">
+          <strong>30+</strong>
+          <span>PROJETOS DIGITAIS</span>
+        </div>
+
+        <div class="stat">
+          <strong>∞</strong>
+          <span>IDEIAS PARA EXPLORAR</span>
+        </div>
+
       </div>
 
-      <div class="stat">
-        <strong>∞</strong>
-        <span>IDEIAS PARA EXPLORAR</span>
-      </div>
     </div>
 
   </div>
+
 </section>
 
-<!-- REDES SOCIAIS -->
+</main>
 
-<section class="social" id="contato">
+<!-- RODAPÉ -->
 
-  <small style="color:#ff354a;letter-spacing:3px;font-weight:bold;">
-    FAÇA PARTE DESTE UNIVERSO
-  </small>
+<footer>
 
-  <h2 style="font-size:34px;margin-top:10px;">
-    Vamos nos conectar?
-  </h2>
+  <div class="container">
 
-  <p style="color:#bbb;margin-top:8px;">
-    Acompanhe minhas aventuras, jogos e novas criações.
-  </p>
+    <div class="footer-logo">
+      TOKYO <span>GAMES</span>
+    </div>
 
-  <div class="social-grid">
+    <p>POR CAUÃ</p>
 
-    <a class="social-card"
-       href="https://www.instagram.com/stu_bs2012/"
-       target="_blank" rel="noopener">
-      <h3>📸 Instagram</h3>
-      <p>@stu_bs2012</p>
-      <span class="btn">ME ACOMPANHE</span>
-    </a>
+    <p>JOGAR • CRIAR • IMAGINAR</p>
 
-    <a class="social-card"
-       href="https://www.roblox.com/users/profile?username=cauapremion2020"
-       target="_blank" rel="noopener">
-      <h3>🎮 Roblox</h3>
-      <p>cauapremion2020</p>
-      <span class="btn">VAMOS JOGAR</span>
-    </a>
+    <div class="footer-links">
+      <a href="#inicio">INÍCIO</a>
+      <a href="#roblox">ROBLOX</a>
+      <a href="#dicas">DICAS</a>
+      <a href="#manga">TOKYO ZERO</a>
+      <a href="#comunidade">COMUNIDADE</a>
+    </div>
+
+    <small>
+      © 2026 TOKYO GAMES — Criado com imaginação por Cauã.
+      Todos os direitos reservados.
+    </small>
 
   </div>
 
-</section>
-
-<footer>
-  <h2>TOKYO <span>GAMES</span></h2>
-  <p>Games • Imaginação • Programação • Mangás • Criatividade</p>
-
-  <small>
-    © 2026 Tokyo Games — Criado com imaginação por Cauã.
-  </small>
 </footer>
+
+<script>
+/* MENU MOBILE */
+
+const menuToggle = document.getElementById("menuToggle");
+const mainNav = document.getElementById("mainNav");
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = mainNav.classList.toggle("open");
+
+  menuToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.setAttribute(
+    "aria-label",
+    isOpen ? "Fechar menu" : "Abrir menu"
+  );
+
+  menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+mainNav.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    mainNav.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Abrir menu");
+    menuToggle.textContent = "☰";
+  });
+});
+
+/* LINKS CONFIGURÁVEIS */
+
+document.querySelectorAll("[data-link]").forEach(link => {
+
+  const key = link.dataset.link;
+  const destination = TOKYO_CONFIG[key];
+
+  if (destination && destination.trim() !== "") {
+    link.href = destination;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+  } else {
+    link.href = "#";
+    link.setAttribute("aria-disabled", "true");
+    link.style.opacity = ".65";
+
+    link.addEventListener("click", event => {
+      event.preventDefault();
+
+      const messages = {
+        youtube: "O endereço do canal do YouTube ainda precisa ser configurado.",
+        whatsapp: "O convite oficial do grupo WhatsApp ainda precisa ser configurado."
+      };
+
+      alert(messages[key] || "Link ainda não configurado.");
+    });
+  }
+});
+
+/* LEITOR DO MANGÁ */
+
+const mangaPages = [
+  {
+    image: "assets/tokyo-zero-pagina-01.webp",
+    caption: "Página 1 — O cotidiano de Kaito."
+  },
+  {
+    image: "assets/tokyo-zero-pagina-02.webp",
+    caption: "Página 2 — A descoberta da anomalia."
+  },
+  {
+    image: "assets/tokyo-zero-pagina-03.webp",
+    caption: "Página 3 — O surgimento do portal."
+  },
+  {
+    image: "assets/tokyo-zero-pagina-04.webp",
+    caption: "Página 4 — A entrada em Tokyo Zero."
+  },
+  {
+    image: "assets/tokyo-zero-pagina-05.webp",
+    caption: "Página 5 — O primeiro encontro misterioso."
+  },
+  {
+    image: "assets/tokyo-zero-pagina-06.webp",
+    caption: "Página 6 — Uma ameaça se aproxima."
+  }
+];
+
+let currentPage = 0;
+
+const mangaImage = document.getElementById("mangaPage");
+const pageCaption = document.getElementById("pageCaption");
+const pageCounter = document.getElementById("pageCounter");
+const prevButton = document.getElementById("prevPage");
+const nextButton = document.getElementById("nextPage");
+
+function updateMangaPage() {
+
+  const page = mangaPages[currentPage];
+
+  mangaImage.src = page.image;
+  mangaImage.alt = `Página ${currentPage + 1} do mangá Tokyo Zero`;
+
+  pageCaption.textContent = page.caption;
+
+  pageCounter.textContent =
+    `Página ${currentPage + 1} de ${mangaPages.length}`;
+
+  prevButton.disabled = currentPage === 0;
+  nextButton.disabled = currentPage === mangaPages.length - 1;
+}
+
+prevButton.addEventListener("click", () => {
+  if (currentPage > 0) {
+    currentPage--;
+    updateMangaPage();
+  }
+});
+
+nextButton.addEventListener("click", () => {
+  if (currentPage < mangaPages.length - 1) {
+    currentPage++;
+    updateMangaPage();
+  }
+});
+
+/* SUPORTE A TECLADO NO LEITOR */
+
+document.addEventListener("keydown", event => {
+
+  const reader = document.getElementById("leitor");
+
+  if (!reader || !reader.getBoundingClientRect().height) return;
+
+  if (event.key === "ArrowRight" && currentPage < mangaPages.length - 1) {
+    currentPage++;
+    updateMangaPage();
+  }
+
+  if (event.key === "ArrowLeft" && currentPage > 0) {
+    currentPage--;
+    updateMangaPage();
+  }
+});
+
+</script>
 
 </body>
 </html>
