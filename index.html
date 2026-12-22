@@ -5,425 +5,522 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Cauã Games | Onde a Imaginação Vira Criação</title>
-
-<meta name="description" content="Entre no universo de Cauã Games: Roblox, games, vídeos, mangás, programação e muita criatividade.">
-
+<title>Tokyo Games | O Universo Criativo de Cauã</title>
+<meta name="description" content="Tokyo Games: o universo de Cauã. Roblox, games, vídeos, programação, mangás e histórias originais.">
 <meta name="theme-color" content="#101010">
 
 <style>
 :root {
-  --bg: #101010;
-  --bg2: #191919;
-  --card: #202020;
-  --red: #e50920;
-  --red-light: #ff354a;
-  --white: #ffffff;
-  --gray: #bdbdbd;
+  --red:#e50920;
+  --red2:#ff354a;
+  --black:#101010;
+  --card:#1d1d1d;
+  --white:#fff;
+  --gray:#c4c4c4;
 }
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, Helvetica, sans-serif;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
+html { scroll-behavior:smooth; }
 body {
-  background: var(--bg);
-  color: var(--white);
-  line-height: 1.6;
-  overflow-x: hidden;
+  background:var(--black);
+  color:var(--white);
+  line-height:1.6;
+  overflow-x:hidden;
 }
 
-a {
-  text-decoration: none;
-  color: inherit;
-}
+a { color:inherit; text-decoration:none; }
 
 header {
-  background: rgba(15,15,15,.96);
-  border-bottom: 1px solid #292929;
-  padding: 18px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
+  background:#080808;
+  border-bottom:2px solid var(--red);
+  padding:16px 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:sticky;
+  top:0;
+  z-index:1000;
 }
 
 .logo {
-  font-size: 25px;
-  font-weight: 900;
-  letter-spacing: -1px;
+  font-size:25px;
+  font-weight:900;
+  white-space:nowrap;
 }
-
-.logo span {
-  color: var(--red);
-}
+.logo span { color:var(--red); }
 
 nav {
-  display: flex;
-  gap: 25px;
-  align-items: center;
+  display:flex;
+  align-items:center;
+  gap:20px;
 }
 
 nav a {
-  font-size: 13px;
-  font-weight: bold;
-  color: #ddd;
-  transition: .3s;
+  font-size:12px;
+  font-weight:bold;
+  transition:.3s;
 }
 
-nav a:hover {
-  color: var(--red-light);
-}
+nav a:hover { color:var(--red2); }
 
 .hero {
-  min-height: 650px;
-  display: flex;
-  align-items: center;
-  padding: 80px 9%;
-  position: relative;
+  min-height:620px;
+  padding:80px 8%;
+  display:flex;
+  align-items:center;
   background:
-    linear-gradient(90deg, rgba(10,10,10,.98), rgba(10,10,10,.68), rgba(10,10,10,.25)),
-    url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1800&q=85')
-    center/cover no-repeat;
+  linear-gradient(90deg,rgba(0,0,0,.96),rgba(0,0,0,.7),rgba(0,0,0,.2)),
+  url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1800&q=85')
+  center/cover;
 }
 
-.hero-content {
-  max-width: 700px;
-  position: relative;
-  z-index: 2;
-}
+.hero-content { max-width:650px; }
 
 .tag {
-  display: inline-block;
-  background: var(--red);
-  padding: 7px 15px;
-  border-radius: 4px;
-  font-size: 11px;
-  font-weight: bold;
-  letter-spacing: 2px;
-  margin-bottom: 22px;
+  display:inline-block;
+  background:var(--red);
+  padding:7px 15px;
+  border-radius:4px;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:2px;
+  margin-bottom:22px;
 }
 
 .hero h1 {
-  font-size: clamp(42px, 7vw, 76px);
-  line-height: 1.05;
-  font-weight: 900;
-  margin-bottom: 22px;
+  font-size:clamp(43px,7vw,76px);
+  line-height:1.05;
+  font-weight:900;
 }
 
-.hero h1 span {
-  color: var(--red-light);
-}
+.hero h1 span { color:var(--red2); }
 
 .hero p {
-  color: #ddd;
-  font-size: 18px;
-  max-width: 570px;
-  margin-bottom: 30px;
+  color:#ddd;
+  font-size:17px;
+  margin:22px 0 28px;
+  max-width:550px;
 }
 
 .btn {
-  display: inline-block;
-  padding: 14px 25px;
-  background: var(--red);
-  border-radius: 5px;
-  font-weight: bold;
-  transition: .3s;
+  display:inline-block;
+  background:var(--red);
+  color:white;
+  padding:13px 22px;
+  border-radius:5px;
+  font-weight:bold;
+  font-size:13px;
+  transition:.3s;
+  border:1px solid var(--red);
+  cursor:pointer;
 }
 
 .btn:hover {
-  background: var(--red-light);
-  transform: translateY(-3px);
+  background:var(--red2);
+  transform:translateY(-3px);
 }
 
 .btn-outline {
-  background: transparent;
-  border: 1px solid white;
-  margin-left: 10px;
+  background:transparent;
+  border-color:white;
+  margin-left:8px;
 }
 
-.btn-outline:hover {
-  background: white;
-  color: black;
-}
+.section { padding:75px 8%; }
 
-.section {
-  padding: 85px 9%;
-}
-
-.section-title {
-  margin-bottom: 40px;
-}
+.section-title { margin-bottom:35px; }
 
 .section-title small {
-  color: var(--red-light);
-  font-weight: bold;
-  letter-spacing: 3px;
-  font-size: 12px;
+  color:var(--red2);
+  font-weight:bold;
+  letter-spacing:3px;
 }
 
 .section-title h2 {
-  font-size: clamp(30px, 4vw, 42px);
-  margin-top: 8px;
+  font-size:clamp(29px,4vw,42px);
+  margin-top:7px;
 }
 
 .section-title p {
-  color: var(--gray);
-  margin-top: 10px;
+  color:var(--gray);
+  margin-top:8px;
 }
 
 .cards {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:23px;
 }
 
 .card {
-  background: var(--card);
-  border-radius: 12px;
-  overflow: hidden;
-  border: 1px solid #303030;
-  transition: .3s;
+  background:var(--card);
+  border-radius:10px;
+  overflow:hidden;
+  border:1px solid #333;
+  transition:.3s;
 }
 
 .card:hover {
-  transform: translateY(-7px);
-  border-color: var(--red);
+  transform:translateY(-6px);
+  border-color:var(--red);
 }
 
 .card img {
-  width: 100%;
-  height: 230px;
-  object-fit: cover;
-  display: block;
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  display:block;
 }
 
-.card-content {
-  padding: 24px;
-}
+.card-content { padding:23px; }
 
 .card-content small {
-  color: var(--red-light);
-  font-weight: bold;
-  letter-spacing: 2px;
+  color:var(--red2);
+  font-weight:bold;
+  letter-spacing:2px;
 }
 
 .card-content h3 {
-  font-size: 22px;
-  margin: 10px 0;
+  font-size:22px;
+  margin:8px 0;
 }
 
 .card-content p {
-  color: var(--gray);
-  font-size: 14px;
-  margin-bottom: 18px;
+  color:var(--gray);
+  font-size:14px;
+  margin-bottom:18px;
 }
 
 .card-link {
-  color: white;
-  font-size: 13px;
-  font-weight: bold;
+  color:var(--red2);
+  font-weight:bold;
+  font-size:13px;
 }
 
-.card-link:hover {
-  color: var(--red-light);
+/* MANGÁ */
+
+.manga-section {
+  background:#171717;
+  padding:75px 8%;
 }
+
+.manga-cover {
+  display:grid;
+  grid-template-columns:1fr 1.15fr;
+  background:#090909;
+  border:2px solid var(--red);
+  border-radius:12px;
+  overflow:hidden;
+  margin-bottom:40px;
+}
+
+.manga-info {
+  padding:35px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.manga-info small {
+  color:var(--red2);
+  font-weight:bold;
+  letter-spacing:3px;
+}
+
+.manga-info h2 {
+  font-size:clamp(40px,6vw,65px);
+  line-height:1;
+  margin:15px 0;
+}
+
+.manga-info h2 span { color:var(--red); }
+
+.manga-info p {
+  color:#ccc;
+  margin-bottom:20px;
+}
+
+.manga-art {
+  min-height:370px;
+  background:
+  linear-gradient(90deg,rgba(0,0,0,.2),transparent),
+  url('https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=1000&q=85')
+  center/cover;
+}
+
+/* QUADRINHOS */
+
+.chapter-title {
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.chapter-title small {
+  color:var(--red2);
+  letter-spacing:3px;
+  font-weight:bold;
+}
+
+.chapter-title h3 {
+  font-size:30px;
+  margin-top:8px;
+}
+
+.comic {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+  max-width:900px;
+  margin:auto;
+}
+
+.panel {
+  background:#f2f0ec;
+  color:#111;
+  min-height:260px;
+  position:relative;
+  overflow:hidden;
+  border:4px solid #080808;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+
+.panel-art {
+  flex:1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:12px;
+  background:
+    radial-gradient(circle at 50% 40%,#555,#111 75%);
+  position:relative;
+  overflow:hidden;
+}
+
+.panel-art.red {
+  background:radial-gradient(circle at 50% 40%,#b51c2b,#160509 75%);
+}
+
+.panel-art.blue {
+  background:radial-gradient(circle at 50% 40%,#155c9d,#080d20 75%);
+}
+
+.character {
+  width:105px;
+  height:145px;
+  position:relative;
+  margin-top:35px;
+}
+
+.character .hair {
+  width:90px;
+  height:65px;
+  position:absolute;
+  top:0;
+  left:8px;
+  background:#080808;
+  border-radius:50% 50% 35% 35%;
+  z-index:2;
+  clip-path:polygon(0 35%,10% 0,28% 22%,44% 0,55% 22%,75% 0,100% 35%,88% 75%,15% 80%);
+}
+
+.character .face {
+  position:absolute;
+  width:65px;
+  height:76px;
+  top:28px;
+  left:20px;
+  border-radius:40% 40% 45% 45%;
+  background:#e9b18a;
+  border:2px solid #111;
+}
+
+.character .face:after {
+  content:"";
+  position:absolute;
+  top:30px;
+  left:12px;
+  width:40px;
+  height:5px;
+  border-top:3px solid #111;
+  border-bottom:3px solid #111;
+}
+
+.character .body {
+  position:absolute;
+  width:105px;
+  height:75px;
+  top:94px;
+  background:#111;
+  border-radius:30px 30px 0 0;
+  border-top:5px solid var(--red);
+}
+
+.character .body:after {
+  content:"T";
+  color:var(--red);
+  font-size:27px;
+  font-weight:900;
+  position:absolute;
+  top:13px;
+  left:43px;
+}
+
+.panel-text {
+  padding:13px;
+  background:white;
+  font-weight:bold;
+  font-size:14px;
+  text-align:center;
+  border-top:3px solid #111;
+}
+
+.speech {
+  position:absolute;
+  top:12px;
+  left:12px;
+  right:12px;
+  background:white;
+  border:2px solid #111;
+  border-radius:50%;
+  padding:12px;
+  text-align:center;
+  font-size:12px;
+  font-weight:bold;
+  z-index:5;
+}
+
+.chapter-note {
+  text-align:center;
+  color:#aaa;
+  font-size:12px;
+  margin:20px 0 35px;
+}
+
+/* SOBRE */
 
 .about {
-  background: #181818;
-  display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: 55px;
-  align-items: center;
-}
-
-.about-image {
-  position: relative;
+  display:grid;
+  grid-template-columns:1fr 1.2fr;
+  gap:45px;
+  align-items:center;
+  background:#101010;
 }
 
 .about-image img {
-  width: 100%;
-  height: 390px;
-  object-fit: cover;
-  border-radius: 12px;
-  border: 2px solid #3b2024;
+  width:100%;
+  height:350px;
+  object-fit:cover;
+  border-radius:12px;
+  border:2px solid #482027;
 }
 
 .about-text h2 {
-  font-size: 37px;
-  margin-bottom: 20px;
+  font-size:36px;
+  margin:10px 0 18px;
 }
 
-.about-text h2 span {
-  color: var(--red-light);
-}
+.about-text h2 span { color:var(--red2); }
 
 .about-text p {
-  color: #ccc;
-  margin-bottom: 15px;
+  color:#ccc;
+  margin-bottom:13px;
 }
 
 .stats {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 15px;
-  margin-top: 28px;
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+  margin-top:22px;
 }
 
 .stat {
-  background: #252525;
-  padding: 20px;
-  border-left: 3px solid var(--red);
-  border-radius: 5px;
+  background:#222;
+  padding:17px;
+  border-left:3px solid var(--red);
+  border-radius:5px;
 }
 
 .stat strong {
-  display: block;
-  font-size: 29px;
-  color: var(--red-light);
+  display:block;
+  color:var(--red2);
+  font-size:28px;
 }
 
 .stat span {
-  color: #ccc;
-  font-size: 12px;
+  color:#ccc;
+  font-size:12px;
 }
 
-.creative {
-  background:
-    linear-gradient(rgba(12,12,12,.90), rgba(12,12,12,.94)),
-    url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&q=85')
-    center/cover fixed;
-  text-align: center;
+/* REDES */
+
+.social {
+  background:#181818;
+  padding:65px 8%;
+  text-align:center;
 }
 
-.creative h2 {
-  font-size: clamp(30px, 4vw, 45px);
-  margin-bottom: 15px;
+.social-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+  max-width:750px;
+  margin:30px auto 0;
 }
 
-.creative h2 span {
-  color: var(--red-light);
+.social-card {
+  background:#222;
+  padding:23px;
+  border:1px solid #383838;
+  border-radius:9px;
+  transition:.3s;
 }
 
-.creative p {
-  color: #ccc;
-  max-width: 700px;
-  margin: 0 auto 30px;
+.social-card:hover {
+  border-color:var(--red);
+  transform:translateY(-4px);
 }
 
-.quote {
-  border-left: 3px solid var(--red);
-  padding: 25px;
-  background: #202020;
-  border-radius: 5px;
-  margin-top: 30px;
-  color: #eee;
-  font-size: 17px;
-}
+.social-card h3 { margin-bottom:5px; }
+.social-card p { color:#bbb; font-size:13px; margin-bottom:15px; }
 
 footer {
-  background: #080808;
-  padding: 45px 9% 25px;
-  text-align: center;
-  border-top: 1px solid #292929;
+  padding:35px 8%;
+  text-align:center;
+  background:#070707;
+  border-top:2px solid var(--red);
 }
 
-footer h2 {
-  font-size: 25px;
-}
-
-footer h2 span {
-  color: var(--red);
-}
-
-footer p {
-  color: #999;
-  font-size: 13px;
-  margin-top: 12px;
-}
-
-.footer-line {
-  height: 1px;
-  background: #292929;
-  margin: 25px 0;
-}
-
-footer small {
-  color: #777;
-}
+footer h2 { font-size:27px; }
+footer h2 span { color:var(--red); }
+footer p { color:#aaa; font-size:13px; margin-top:8px; }
+footer small { display:block; color:#777; margin-top:22px; }
 
 @media(max-width:850px) {
-  header {
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  nav {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-  }
-
-  .cards {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .about {
-    grid-template-columns: 1fr;
-  }
+  header { flex-direction:column; gap:13px; }
+  nav { flex-wrap:wrap; justify-content:center; gap:13px; }
+  .cards { grid-template-columns:repeat(2,1fr); }
+  .about,.manga-cover { grid-template-columns:1fr; }
+  .manga-art { min-height:280px; }
 }
 
 @media(max-width:550px) {
-  .hero {
-    min-height: 570px;
-    padding: 65px 7%;
-    background-position: 60% center;
-  }
-
-  .hero p {
-    font-size: 15px;
-  }
-
-  .section {
-    padding: 60px 6%;
-  }
-
-  .cards {
-    grid-template-columns: 1fr;
-  }
-
-  .card img {
-    height: 220px;
-  }
-
-  .btn {
-    margin-bottom: 10px;
-  }
-
-  .btn-outline {
-    margin-left: 0;
-  }
-
-  .about-image img {
-    height: 260px;
-  }
-
-  .about-text h2 {
-    font-size: 30px;
-  }
-
-  .stats {
-    grid-template-columns: 1fr 1fr;
-  }
+  .hero { min-height:540px; padding:60px 6%; }
+  .section,.manga-section { padding:55px 6%; }
+  .cards { grid-template-columns:1fr; }
+  .comic { grid-template-columns:1fr; }
+  .panel { min-height:290px; }
+  .social-grid { grid-template-columns:1fr; }
+  .about-image img { height:260px; }
+  .about-text h2 { font-size:30px; }
+  .btn-outline { margin:8px 0 0; }
 }
 </style>
 </head>
@@ -431,11 +528,11 @@ footer small {
 <body>
 
 <header>
-  <a href="#inicio" class="logo">CAUÃ <span>GAMES</span></a>
+  <a class="logo" href="#inicio">TOKYO <span>GAMES</span></a>
 
   <nav>
     <a href="#inicio">INÍCIO</a>
-    <a href="#universo">MEU UNIVERSO</a>
+    <a href="#universo">UNIVERSO</a>
     <a href="#games">GAMES</a>
     <a href="#videos">VÍDEOS</a>
     <a href="#mangas">MANGÁS</a>
@@ -443,203 +540,286 @@ footer small {
   </nav>
 </header>
 
-<!-- APRESENTAÇÃO -->
+<!-- INÍCIO -->
 
 <section class="hero" id="inicio">
   <div class="hero-content">
-
-    <span class="tag">BEM-VINDO AO MEU UNIVERSO</span>
+    <span class="tag">BEM-VINDO AO TOKYO GAMES</span>
 
     <h1>
       ONDE A<br>
       IMAGINAÇÃO<br>
-      <span>VIRA CRIAÇÃO.</span>
+      VIRA <span>CRIAÇÃO.</span>
     </h1>
 
     <p>
       Games, mundos incríveis, personagens, histórias,
       programação e ideias que não têm limites.
-      Aqui a criatividade é quem manda!
+      Este é o meu universo!
     </p>
 
     <a href="#universo" class="btn">EXPLORAR MEU UNIVERSO</a>
     <a href="#sobre" class="btn btn-outline">MINHA HISTÓRIA</a>
-
   </div>
 </section>
 
 <!-- UNIVERSO -->
 
 <section class="section" id="universo">
-
   <div class="section-title">
     <small>EXPLORE</small>
     <h2>Meu universo criativo</h2>
-    <p>Um pouco de tudo que faz parte da minha imaginação.</p>
+    <p>Games, vídeos e histórias que nascem da imaginação.</p>
   </div>
 
   <div class="cards">
 
     <article class="card" id="games">
-      <img
-        src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=900&q=85"
-        alt="Controle de videogame e universo gamer">
+      <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=900&q=85"
+      alt="Universo de videogames">
 
       <div class="card-content">
-        <small>01 / GAMES</small>
+        <small>01 / ROBLOX</small>
         <h3>Universo dos Games</h3>
-        <p>
-          Roblox, experiências, desafios, jogos,
-          descobertas e tudo que torna o mundo gamer tão divertido.
-        </p>
-        <a href="#videos" class="card-link">EXPLORAR →</a>
+        <p>Jogos, desafios, experiências e aventuras no Roblox e em outros mundos digitais.</p>
+        <a class="card-link" href="https://www.roblox.com/users/profile?username=cauapremion2020" target="_blank" rel="noopener">ACESSAR ROBLOX →</a>
       </div>
     </article>
 
     <article class="card" id="videos">
-      <img
-        src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=900&q=85"
-        alt="Ambiente de videogame e criação de conteúdo">
+      <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=900&q=85"
+      alt="Criação de vídeos e games">
 
       <div class="card-content">
-        <small>02 / VÍDEOS</small>
+        <small>02 / CRIAÇÃO</small>
         <h3>Meu Espaço de Vídeos</h3>
-        <p>
-          Gameplays, ideias, momentos divertidos,
-          experiências e conteúdos criados por mim.
-        </p>
-        <a href="#sobre" class="card-link">CONHECER →</a>
+        <p>Gameplays, desafios, experiências e conteúdos criados com muita criatividade.</p>
+        <a class="card-link" href="https://www.instagram.com/stu_bs2012/" target="_blank" rel="noopener">ACOMPANHAR →</a>
       </div>
     </article>
 
     <article class="card" id="mangas">
-      <img
-        src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=85"
-        alt="Ilustração de cultura anime e mangá">
+      <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=85"
+      alt="Mangás e histórias em quadrinhos">
 
       <div class="card-content">
         <small>03 / MANGÁS</small>
-        <h3>Histórias e Mangás</h3>
-        <p>
-          Personagens, universos, aventuras e histórias
-          que começam na imaginação e ganham vida.
-        </p>
-        <a href="#sobre" class="card-link">DESCOBRIR →</a>
+        <h3>Tokyo Manga World</h3>
+        <p>Personagens, aventuras, mistérios e histórias originais criadas para este universo.</p>
+        <a class="card-link" href="#meu-manga">LER MEU MANGÁ →</a>
       </div>
     </article>
 
   </div>
 </section>
 
-<!-- PROGRAMAÇÃO -->
+<!-- MANGÁ ORIGINAL -->
 
-<section class="section creative">
+<section class="manga-section" id="meu-manga">
 
-  <span class="tag">CRIATIVIDADE SEM LIMITES</span>
+  <div class="section-title">
+    <small>UMA CRIAÇÃO ORIGINAL TOKYO GAMES</small>
+    <h2>Meu universo de mangás</h2>
+    <p>Uma história criada especialmente para este espaço.</p>
+  </div>
 
-  <h2>Não gosto apenas de jogar.<br>
-    Gosto de <span>CRIAR UNIVERSOS.</span>
-  </h2>
+  <div class="manga-cover">
 
-  <p>
-    A programação também faz parte da minha imaginação.
-    Transformar uma ideia em um site, criar experiências
-    digitais e construir projetos são algumas das coisas
-    que mais gosto de fazer.
-  </p>
+    <div class="manga-info">
+      <small>TOKYO ORIGINAL STORY</small>
 
-  <div class="stats" style="max-width:500px;margin:30px auto 0;">
+      <h2>TOKYO<br><span>ZERO</span></h2>
 
-    <div class="stat">
-      <strong>30+</strong>
-      <span>PROJETOS CRIADOS</span>
+      <h3>O DESPERTAR</h3>
+
+      <p>
+        Em uma cidade onde mundos digitais e realidade
+        começam a se misturar, um jovem descobre um portal
+        misterioso. Agora, sua criatividade será sua maior
+        força para enfrentar o desconhecido.
+      </p>
+
+      <p><strong>Gênero:</strong> Aventura • Ação • Mistério • Fantasia</p>
+
+      <a href="#capitulo1" class="btn">LER CAPÍTULO 1 →</a>
     </div>
 
-    <div class="stat">
-      <strong>∞</strong>
-      <span>IDEIAS PARA EXPLORAR</span>
+    <div class="manga-art"
+      role="img"
+      aria-label="Ilustração temática de mangá e universo japonês">
     </div>
+
+  </div>
+
+  <!-- CAPÍTULO 1 -->
+
+  <div id="capitulo1">
+
+    <div class="chapter-title">
+      <small>TOKYO ZERO — CAPÍTULO 01</small>
+      <h3>O PORTAL DAS POSSIBILIDADES</h3>
+      <p>Uma nova aventura está prestes a começar.</p>
+    </div>
+
+    <div class="comic">
+
+      <article class="panel">
+        <div class="panel-art">
+          <div class="speech">Mais um dia... mais uma ideia!</div>
+          <div class="character">
+            <div class="hair"></div>
+            <div class="face"></div>
+            <div class="body"></div>
+          </div>
+        </div>
+        <div class="panel-text">
+          Kaito adorava criar mundos, jogos e histórias.
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-art blue">
+          <div class="speech">O que é AQUILO?!</div>
+          <div style="font-size:95px;color:#62dcff;text-shadow:0 0 25px #00bfff;">◉</div>
+        </div>
+        <div class="panel-text">
+          Certa noite, uma luz misteriosa apareceu em sua tela.
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-art red">
+          <div class="speech">Kaito... sua imaginação abriu a passagem.</div>
+          <div style="font-size:90px;color:white;text-shadow:0 0 25px red;">✦</div>
+        </div>
+        <div class="panel-text">
+          Uma voz desconhecida surgiu do outro lado do portal.
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-art">
+          <div class="speech">Então... vamos descobrir o que existe lá!</div>
+          <div class="character">
+            <div class="hair"></div>
+            <div class="face"></div>
+            <div class="body"></div>
+          </div>
+        </div>
+        <div class="panel-text">
+          Sem saber o que encontraria, Kaito deu o primeiro passo.
+        </div>
+      </article>
+
+    </div>
+
+    <p class="chapter-note">
+      FIM DO CAPÍTULO 01 — A AVENTURA ESTÁ APENAS COMEÇANDO.
+    </p>
 
   </div>
 
 </section>
 
-<!-- SOBRE -->
+<!-- SOBRE CAUÃ -->
 
 <section class="section about" id="sobre">
 
   <div class="about-image">
-
     <img
       src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1000&q=85"
       alt="Céu estrelado representando imaginação e possibilidades">
-
   </div>
 
   <div class="about-text">
 
     <small style="color:#ff354a;letter-spacing:3px;font-weight:bold;">
-      POR TRÁS DAS IDEIAS
+      POR TRÁS DO TOKYO GAMES
     </small>
 
     <h2>Prazer, eu sou o <span>Cauã!</span></h2>
 
     <p>
-      Sou apaixonado por games, tecnologia, programação,
-      criação de sites, vídeos, mangás e tudo que envolve
-      imaginação.
+      Sou apaixonado por games, Roblox, tecnologia,
+      programação, criação de sites, vídeos, mangás
+      e tudo que envolve imaginação.
     </p>
 
     <p>
-      Minha trajetória me ensinou que os desafios não
-      precisam determinar até onde podemos chegar.
-      Encontrei na criatividade uma maneira de expressar
-      minhas ideias, descobrir meus talentos e construir
-      meus próprios caminhos.
+      Minha trajetória teve desafios, mas aprendi que
+      eles não precisam definir o nosso futuro.
+      Transformei dificuldades em motivação e encontrei
+      na criatividade uma maneira de expressar minhas ideias.
     </p>
 
     <p>
       Mesmo ainda jovem, já desenvolvi mais de 30 projetos
-      digitais. E isso é só o começo!
+      digitais. E continuo aprendendo, experimentando
+      e criando coisas novas.
     </p>
 
-    <div class="quote">
-      "Se consigo imaginar, posso começar a criar.
-      O próximo universo pode nascer de uma simples ideia."
+    <p><strong>Aqui, a imaginação não tem limites!</strong></p>
+
+    <div class="stats">
+      <div class="stat">
+        <strong>30+</strong>
+        <span>PROJETOS CRIADOS</span>
+      </div>
+
+      <div class="stat">
+        <strong>∞</strong>
+        <span>IDEIAS PARA EXPLORAR</span>
+      </div>
     </div>
+
+  </div>
+</section>
+
+<!-- REDES SOCIAIS -->
+
+<section class="social" id="contato">
+
+  <small style="color:#ff354a;letter-spacing:3px;font-weight:bold;">
+    FAÇA PARTE DESTE UNIVERSO
+  </small>
+
+  <h2 style="font-size:34px;margin-top:10px;">
+    Vamos nos conectar?
+  </h2>
+
+  <p style="color:#bbb;margin-top:8px;">
+    Acompanhe minhas aventuras, jogos e novas criações.
+  </p>
+
+  <div class="social-grid">
+
+    <a class="social-card"
+       href="https://www.instagram.com/stu_bs2012/"
+       target="_blank" rel="noopener">
+      <h3>📸 Instagram</h3>
+      <p>@stu_bs2012</p>
+      <span class="btn">ME ACOMPANHE</span>
+    </a>
+
+    <a class="social-card"
+       href="https://www.roblox.com/users/profile?username=cauapremion2020"
+       target="_blank" rel="noopener">
+      <h3>🎮 Roblox</h3>
+      <p>cauapremion2020</p>
+      <span class="btn">VAMOS JOGAR</span>
+    </a>
 
   </div>
 
 </section>
 
-<!-- ENCERRAMENTO -->
-
-<section class="section creative">
-
-  <h2>ESTE É O MEU <span>MUNDO!</span></h2>
-
-  <p>
-    Um espaço para jogar, inventar, experimentar,
-    criar histórias e deixar a imaginação ir muito além.
-    Entre, explore e divirta-se!
-  </p>
-
-  <a href="#inicio" class="btn">VOLTAR AO INÍCIO ↑</a>
-
-</section>
-
 <footer>
-
-  <h2>CAUÃ <span>GAMES</span></h2>
-
+  <h2>TOKYO <span>GAMES</span></h2>
   <p>Games • Imaginação • Programação • Mangás • Criatividade</p>
 
-  <div class="footer-line"></div>
-
   <small>
-    © 2026 CAUÃ GAMES — Feito com criatividade e imaginação.
+    © 2026 Tokyo Games — Criado com imaginação por Cauã.
   </small>
-
 </footer>
 
 </body>
