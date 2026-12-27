@@ -5,10 +5,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>TOKYO GAMES | Roblox, Games e Tokyo Zero</title>
+<title>stu_bs2012 | Roblox, Games e Tokyo Zero</title>
 
-<meta name="description" content="Entre no universo TOKYO GAMES: Roblox, dicas de jogos, YouTube e o mangá original Tokyo Zero, uma aventura de ficção científica e mistério criada por Cauã.">
-<meta name="theme-color" content="#101010">
+<meta name="description" content="Entre no universo stu_bs2012: Roblox, dicas de jogos, YouTube e o mangá original Tokyo Zero, uma aventura de ficção científica e mistério criada por Cauã.">
+<meta name="theme-color" content="#39ff14">
 <meta name="robots" content="index, follow">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,15 +17,15 @@
 
 <style>
 :root {
-  --red: #e50920;
-  --red-light: #ff354a;
-  --black: #101010;
-  --dark: #151515;
-  --card: #1d1d1d;
-  --card-light: #252525;
+  --red: #39ff14;
+  --red-light: #75ff42;
+  --black: #050805;
+  --dark: #0b110b;
+  --card: #101810;
+  --card-light: #182318;
   --white: #fff;
   --gray: #bdbdbd;
-  --border: #343434;
+  --border: #244024;
   --max: 1180px;
 }
 
@@ -210,10 +210,11 @@ nav a:hover {
   align-items: center;
   position: relative;
   background:
-    linear-gradient(90deg, #080808 0%, rgba(8,8,8,.94) 37%, rgba(8,8,8,.53) 100%),
-    url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1900&q=85')
-    center/cover no-repeat;
+    radial-gradient(ellipse at 78% 48%, rgba(57,255,20,.16), transparent 42%),
+    linear-gradient(105deg, #030603 0%, #071007 58%, #020402 100%);
   border-bottom: 3px solid var(--red);
+  isolation: isolate;
+  overflow: hidden;
 }
 
 .hero-content {
@@ -222,6 +223,37 @@ nav a:hover {
   padding: 90px 0;
   max-width: 1180px;
 }
+
+/* PERSONAGEM ORIGINAL INTEGRADO AO HERO — NÃO É UM BANNER SEPARADO */
+.hero-art {
+  position: absolute;
+  z-index: 0;
+  top: 50%;
+  right: max(3%, calc((100vw - 1380px) / 2));
+  transform: translateY(-50%);
+  width: min(47vw, 610px);
+  aspect-ratio: 1;
+  pointer-events: none;
+}
+.hero-art::before {
+  content: "";
+  position: absolute;
+  inset: 5%;
+  border-radius: 50%;
+  background: #39ff14;
+  filter: blur(85px);
+  opacity: .14;
+}
+.hero-art img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 0 28px rgba(57,255,20,.24));
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 18%, #000 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 18%, #000 100%);
+}
+.hero-content { position: relative; z-index: 1; }
 
 .hero-tag {
   display: inline-block;
@@ -241,7 +273,8 @@ nav a:hover {
   line-height: .91;
   letter-spacing: -1px;
   text-transform: uppercase;
-  max-width: 780px;
+  max-width: 690px;
+  text-shadow: 0 3px 22px #000;
 }
 
 .hero h1 span {
@@ -734,10 +767,10 @@ nav a:hover {
   min-height: 380px;
   border-radius: 10px;
   background:
-    linear-gradient(0deg,rgba(0,0,0,.35),transparent),
-    url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85')
-    center/cover;
-  border: 1px solid #4b252a;
+    linear-gradient(0deg,rgba(0,8,0,.18),rgba(0,0,0,.05)),
+    url('assets/stu-character.webp') center/cover no-repeat;
+  border: 1px solid rgba(57,255,20,.55);
+  box-shadow: 0 0 32px rgba(57,255,20,.12);
 }
 
 .about-text h2 {
@@ -905,9 +938,25 @@ footer small {
   }
 
   .hero {
-    min-height: 590px;
-    background-position: 60% center;
+    min-height: 760px;
+    align-items: flex-start;
   }
+
+  .hero-art {
+    width: min(92vw, 520px);
+    top: auto;
+    bottom: -6%;
+    right: 50%;
+    transform: translateX(50%);
+    opacity: .76;
+  }
+
+  .hero-art img {
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 70%, transparent 100%);
+    mask-image: linear-gradient(180deg, #000 0%, #000 70%, transparent 100%);
+  }
+
+  .hero-content { z-index: 2; }
 
   .hero-content {
     width: 88%;
@@ -1009,6 +1058,14 @@ footer small {
     animation-duration: .01ms !important;
   }
 }
+
+/* ACABAMENTO DA IDENTIDADE STU_BS2012 */
+::selection { background: #39ff14; color: #030603; }
+.quick-links { background: #091009; }
+.quick-item:hover strong, .footer-links a:hover { color: #75ff42; }
+.feature-card, .tip-card, .community-box, .youtube-box { border-color: rgba(57,255,20,.18); }
+.btn:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid #75ff42; outline-offset: 4px; }
+@media (min-width: 681px) { .hero-content { max-width: 1180px; } .hero h1, .hero p, .hero-tag, .hero-actions, .hero-bottom { max-width: 58%; } }
 </style>
 </head>
 
@@ -1027,7 +1084,7 @@ const TOKYO_CONFIG = {
   <div class="header-inner">
 
     <a class="logo" href="#inicio">
-      TOKYO <span>GAMES</span>
+      stu_<span>bs2012</span>
     </a>
 
     <button class="menu-toggle"
@@ -1056,9 +1113,11 @@ const TOKYO_CONFIG = {
 
 <section class="hero" id="inicio">
 
+  <div class="hero-art" aria-hidden="true"><img src="assets/stu-character.webp" alt=""></div>
+
   <div class="hero-content">
 
-    <span class="hero-tag">BEM-VINDO AO MEU UNIVERSO</span>
+    <span class="hero-tag">BEM-VINDO AO UNIVERSO STU_BS2012</span>
 
     <h1>
       ONDE A<br>
@@ -1069,7 +1128,7 @@ const TOKYO_CONFIG = {
     <p>
       Roblox, desafios, dicas, vídeos e histórias originais.
       Explore mundos digitais, descubra mistérios e acompanhe
-      as criações do universo TOKYO GAMES.
+      as criações do universo stu_bs2012.
     </p>
 
     <div class="hero-actions">
@@ -1365,7 +1424,7 @@ const TOKYO_CONFIG = {
 
         <div class="manga-meta">
           GÊNERO: FICÇÃO CIENTÍFICA • MISTÉRIO • AÇÃO • CONSPIRAÇÃO
-          <br>OBRA FICCIONAL — UNIVERSO ORIGINAL TOKYO GAMES
+          <br>OBRA FICCIONAL — UNIVERSO ORIGINAL STU_BS2012
         </div>
 
         <a href="#leitor" class="btn">LER CAPÍTULO 01 →</a>
@@ -1437,7 +1496,7 @@ const TOKYO_CONFIG = {
 
         <span class="eyebrow">FAÇA PARTE DO UNIVERSO</span>
 
-        <h2>TOKYO GAMES COMMUNITY</h2>
+        <h2>STU_BS2012 COMMUNITY</h2>
 
         <p>
           Um grupo exclusivo para quem curte games, Roblox, mangás
@@ -1479,7 +1538,7 @@ const TOKYO_CONFIG = {
 
     <div class="about-text">
 
-      <span class="eyebrow">POR TRÁS DO TOKYO GAMES</span>
+      <span class="eyebrow">POR TRÁS DO STU_BS2012</span>
 
       <h2>PRAZER, EU SOU O <span class="red">CAUÃ!</span></h2>
 
@@ -1533,7 +1592,7 @@ const TOKYO_CONFIG = {
   <div class="container">
 
     <div class="footer-logo">
-      TOKYO <span>GAMES</span>
+      stu_<span>bs2012</span>
     </div>
 
     <p>POR CAUÃ</p>
@@ -1549,7 +1608,7 @@ const TOKYO_CONFIG = {
     </div>
 
     <small>
-      © 2026 TOKYO GAMES — Criado com imaginação por Cauã.
+      © 2026 STU_BS2012 — Criado com imaginação por Cauã.
       Todos os direitos reservados.
     </small>
 
