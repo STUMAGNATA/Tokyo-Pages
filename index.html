@@ -5,9 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>stu_bs2012 | Roblox, Games e Tokyo Zero</title>
+<title>STU_BS2012 | Roblox, Mangás, Games e Vídeos</title>
 
-<meta name="description" content="Entre no universo stu_bs2012: Roblox, dicas de jogos, YouTube e o mangá original Tokyo Zero, uma aventura de ficção científica e mistério criada por Cauã.">
+<meta name="description" content="Entre no universo STU_BS2012: Roblox, games, vídeos curtos, histórias em estilo blocado e o mangá original Tokyo Zero.">
 <meta name="theme-color" content="#39ff14">
 <meta name="robots" content="index, follow">
 
@@ -1072,6 +1072,131 @@ footer small {
 .feature-card, .tip-card, .community-box, .youtube-box { border-color: rgba(57,255,20,.18); }
 .btn:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid #75ff42; outline-offset: 4px; }
 @media (min-width: 681px) { .hero-content { max-width: 1180px; } .hero h1, .hero p, .hero-tag, .hero-actions, .hero-bottom { max-width: 58%; } }
+
+
+.shorts-feature { max-width:330px; margin:24px auto 26px; }
+.shorts-feature > .eyebrow { display:block; margin-bottom:10px; }
+.shorts-frame {
+  position:relative; width:100%; aspect-ratio:9/16;
+  max-height:520px; overflow:hidden; border:1px solid #39ff14;
+  border-radius:12px; background:#050805;
+  box-shadow:0 0 25px rgba(57,255,20,.13);
+}
+.shorts-frame iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+
+/* REFORÇO DA IDENTIDADE VERDE NEON */
+:root {
+  --red: #39ff14;
+  --red-light: #8aff70;
+  --border: #245c22;
+}
+header { border-bottom-color: rgba(57,255,20,.42); }
+nav a:hover, nav a:focus-visible { color: #8aff70; text-shadow: 0 0 12px rgba(57,255,20,.55); }
+.quick-links { background: #071007; border-bottom-color: #245c22; }
+.quick-item { border-right-color: rgba(57,255,20,.18); }
+.quick-item:hover { background: #102010; }
+.quick-item strong { color: #f5fff3; }
+.feature-card, .tip-card { border-color: rgba(57,255,20,.24); }
+.feature-card:hover, .tip-card:hover { border-color: #39ff14; box-shadow: 0 12px 35px rgba(57,255,20,.09); }
+.roblox-banner { border-color: rgba(57,255,20,.35); }
+.roblox-profile { background: #0c190c; border: 1px solid rgba(57,255,20,.2); }
+.btn { box-shadow: 0 0 18px rgba(57,255,20,.12); }
+.btn:hover { box-shadow: 0 0 24px rgba(57,255,20,.28); }
+.reader-page { border-color: #39ff14; box-shadow: 0 0 25px rgba(57,255,20,.10); }
+.community-box { border-color: rgba(57,255,20,.25); border-left-color: #39ff14; }
+.about-stats .stat { border-color: rgba(57,255,20,.3); }
+footer { border-top: 2px solid #39ff14; }
+.footer-logo span { color: #39ff14; }
+
+/* NOVO MANGÁ EM ESTÉTICA BLOX */
+.stu-manga-section {
+  background:
+    radial-gradient(ellipse at 82% 18%, rgba(57,255,20,.10), transparent 38%),
+    linear-gradient(180deg,#080d08,#050805);
+  border-top: 1px solid rgba(57,255,20,.22);
+  border-bottom: 1px solid rgba(57,255,20,.22);
+}
+.stu-manga-feature {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  min-height: 440px;
+  overflow: hidden;
+  border: 1px solid rgba(57,255,20,.48);
+  border-radius: 12px;
+  background: linear-gradient(125deg,#101b10,#080b08 65%);
+  box-shadow: 0 0 38px rgba(57,255,20,.07);
+}
+.stu-manga-character {
+  min-height: 440px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: radial-gradient(circle at center,rgba(57,255,20,.16),#071007 65%);
+}
+.stu-manga-character::after {
+  content:"";
+  position:absolute; inset:0;
+  background:linear-gradient(0deg,rgba(0,0,0,.65),transparent 40%);
+  pointer-events:none;
+}
+.stu-manga-character img {
+  width:100%; height:100%; max-height:520px;
+  object-fit:contain; padding:20px;
+  filter:drop-shadow(0 0 25px rgba(57,255,20,.22));
+}
+.character-label {
+  position:absolute; z-index:1; bottom:18px; left:20px;
+  padding:8px 11px; border:1px solid #39ff14;
+  background:rgba(3,10,3,.82); color:#8aff70;
+  font-size:9px; font-weight:900; letter-spacing:1.5px;
+}
+.stu-manga-intro {
+  padding:clamp(28px,5vw,58px);
+  display:flex; flex-direction:column; justify-content:center;
+}
+.stu-manga-intro h3 {
+  font:900 clamp(42px,6vw,68px)/.95 'Barlow Condensed',sans-serif;
+  margin:16px 0 20px;
+}
+.stu-manga-intro p { color:#c6d0c4; font-size:14px; margin-bottom:13px; }
+.stu-manga-tags { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 24px; }
+.stu-manga-tags span {
+  border:1px solid rgba(57,255,20,.45); border-radius:3px;
+  padding:6px 9px; color:#a4ff91; font-size:9px;
+  font-weight:900; letter-spacing:1px;
+}
+.stu-reader { margin-top:65px; padding:28px; border:1px solid rgba(57,255,20,.25); border-radius:12px; background:#090e09; }
+.stu-reader-stage {
+  max-width:820px; min-height:390px; margin:0 auto 22px;
+  display:grid; grid-template-columns:1fr 1fr; align-items:center;
+  overflow:hidden; border:2px solid #39ff14; border-radius:8px;
+  background:radial-gradient(circle at 30% 45%,#1b3a19,#071007 70%);
+}
+.stu-reader-art { min-height:390px; position:relative; display:grid; place-items:center; overflow:hidden; }
+.stu-reader-art img { position:relative; z-index:1; width:100%; height:390px; object-fit:contain; filter:drop-shadow(0 0 22px rgba(57,255,20,.22)); }
+.stu-reader-glow { position:absolute; width:70%; aspect-ratio:1; border-radius:50%; background:#39ff14; filter:blur(75px); opacity:.12; }
+.stu-reader-dialogue {
+  margin:24px; padding:22px; background:#eff5ed; color:#101810;
+  border:4px solid #101810; border-radius:12px;
+  font:800 clamp(18px,3vw,26px)/1.35 'Barlow Condensed',sans-serif;
+  box-shadow:8px 8px 0 #39ff14;
+}
+.stu-reader .reader-controls { margin:0; }
+.stu-reader .reader-controls button { border-color:#39ff14; }
+.stu-reader .reader-controls button:not(:disabled):hover { background:#173317; }
+@media(max-width:900px) {
+  .stu-manga-feature { grid-template-columns:1fr; }
+  .stu-manga-character { min-height:340px; }
+}
+@media(max-width:680px) {
+  .stu-reader { padding:16px 10px; }
+  .stu-reader-stage { grid-template-columns:1fr; }
+  .stu-reader-art { min-height:280px; }
+  .stu-reader-art img { height:280px; }
+  .stu-reader-dialogue { margin:12px 18px 22px; }
+}
+
 </style>
 </head>
 
@@ -1105,6 +1230,8 @@ const TOKYO_CONFIG = {
       <a href="#roblox">ROBLOX</a>
       <a href="#dicas">GAME TIPS</a>
       <a href="#youtube">YOUTUBE</a>
+      <a href="#stu-manga">STU MANGÁ</a>
+      <a href="#stu-manga">STU MANGÁ</a>
       <a href="#manga">TOKYO ZERO</a>
       <a href="#comunidade">COMUNIDADE</a>
       <a href="#sobre">SOBRE</a>
@@ -1366,6 +1493,19 @@ const TOKYO_CONFIG = {
         Acompanhe minhas criações e venha fazer parte dessa jornada!
       </p>
 
+      <div class="shorts-feature">
+        <span class="eyebrow">SHORT DE REFERÊNCIA</span>
+        <div class="shorts-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/JHa1DTaUU2M"
+            title="Short de referência do canal STU_BS2012"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+
       <a href="#youtube"
         class="btn external-link"
         data-link="youtube"
@@ -1381,6 +1521,54 @@ const TOKYO_CONFIG = {
 
   </div>
 
+</section>
+
+<!-- NOVO MANGÁ STU — PERSONAGEM OFICIAL DO SITE -->
+
+<section class="section stu-manga-section" id="stu-manga">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">NOVA SÉRIE ORIGINAL • STU_BS2012</span>
+      <h2>O MUNDO <span class="red">BLOX</span></h2>
+      <p>Uma aventura em um universo de mundos blocados, desafios inesperados e mistérios. O protagonista é o mesmo personagem que representa o STU_BS2012 no site.</p>
+    </div>
+
+    <div class="stu-manga-feature">
+      <div class="stu-manga-character">
+        <img id="stuMangaCharacter" alt="Personagem oficial STU_BS2012, o mesmo personagem exibido no topo do site" loading="lazy">
+        <span class="character-label">PERSONAGEM OFICIAL STU_BS2012</span>
+      </div>
+      <div class="stu-manga-intro">
+        <span class="eyebrow">CAPÍTULO 01 • O PRIMEIRO SPAWN</span>
+        <h3>QUANDO O MUNDO<br><span class="red">DESAPARECEU</span></h3>
+        <p>STU entra em um mundo aparentemente comum. Mas, quando o cenário começa a desaparecer bloco por bloco, ele percebe que existe algo controlando aquele universo.</p>
+        <p>Para descobrir quem está por trás disso, ele precisará explorar mapas desconhecidos, resolver enigmas e encontrar aliados.</p>
+        <div class="stu-manga-tags"><span>AVENTURA</span><span>MISTÉRIO</span><span>UNIVERSO BLOX</span></div>
+        <a href="#stuMangaReader" class="btn">LER CAPÍTULO 01 →</a>
+      </div>
+    </div>
+
+    <div class="stu-reader" id="stuMangaReader">
+      <div class="reader-heading">
+        <span class="eyebrow">O MUNDO BLOX</span>
+        <h3 id="stuPageTitle">PÁGINA 01 — O SPAWN</h3>
+        <p id="stuPageText">Tudo parecia normal… até o chão começar a desaparecer.</p>
+      </div>
+      <div class="stu-reader-stage">
+        <div class="stu-reader-art">
+          <img id="stuReaderCharacter" alt="Personagem STU_BS2012 na história O Mundo Blox" loading="lazy">
+          <div class="stu-reader-glow"></div>
+        </div>
+        <div class="stu-reader-dialogue" id="stuPageDialogue">STU: Ué… onde foi parar o mapa?</div>
+      </div>
+      <div class="reader-controls">
+        <button id="stuPrevPage" type="button" disabled>← ANTERIOR</button>
+        <span id="stuPageCounter" style="font-size:12px;color:#aaa;">Página 1 de 4</span>
+        <button id="stuNextPage" type="button">PRÓXIMA →</button>
+      </div>
+      <p class="reader-notice">História original e fictícia. Personagens e acontecimentos desta série pertencem ao universo criativo STU_BS2012.</p>
+    </div>
+  </div>
 </section>
 
 <!-- MANGÁ -->
@@ -1677,6 +1865,41 @@ document.querySelectorAll("[data-link]").forEach(link => {
     });
   }
 });
+
+
+/* O MUNDO BLOX — reutiliza a imagem exata do personagem oficial do HERO */
+const officialStuCharacter = document.querySelector(".hero-art img");
+const stuMangaCharacter = document.getElementById("stuMangaCharacter");
+const stuReaderCharacter = document.getElementById("stuReaderCharacter");
+if (officialStuCharacter && stuMangaCharacter && stuReaderCharacter) {
+  stuMangaCharacter.src = officialStuCharacter.currentSrc || officialStuCharacter.src;
+  stuReaderCharacter.src = officialStuCharacter.currentSrc || officialStuCharacter.src;
+}
+const stuPages = [
+  {title:"PÁGINA 01 — O SPAWN",text:"Tudo parecia normal… até o chão começar a desaparecer.",dialogue:"STU: Ué… onde foi parar o mapa?"},
+  {title:"PÁGINA 02 — O AVISO",text:"Um painel verde surge no céu e mostra uma mensagem desconhecida.",dialogue:"SISTEMA: MUNDO EM REINICIALIZAÇÃO. STU: Isso não parece bom…"},
+  {title:"PÁGINA 03 — O PORTAL",text:"No meio do cenário vazio, aparece uma passagem para uma área que não existe no mapa.",dialogue:"STU: Se eu quiser respostas, vou ter que entrar."},
+  {title:"PÁGINA 04 — CONTINUA…",text:"Do outro lado, uma silhueta observa STU. A aventura está apenas começando.",dialogue:"VOZ DESCONHECIDA: Finalmente você chegou."}
+];
+let stuCurrentPage = 0;
+const stuTitle = document.getElementById("stuPageTitle");
+const stuText = document.getElementById("stuPageText");
+const stuDialogue = document.getElementById("stuPageDialogue");
+const stuCounter = document.getElementById("stuPageCounter");
+const stuPrev = document.getElementById("stuPrevPage");
+const stuNext = document.getElementById("stuNextPage");
+function updateStuMangaPage() {
+  const page = stuPages[stuCurrentPage];
+  stuTitle.textContent = page.title;
+  stuText.textContent = page.text;
+  stuDialogue.textContent = page.dialogue;
+  stuCounter.textContent = `Página ${stuCurrentPage + 1} de ${stuPages.length}`;
+  stuPrev.disabled = stuCurrentPage === 0;
+  stuNext.disabled = stuCurrentPage === stuPages.length - 1;
+}
+stuPrev.addEventListener("click", () => { if (stuCurrentPage > 0) { stuCurrentPage--; updateStuMangaPage(); } });
+stuNext.addEventListener("click", () => { if (stuCurrentPage < stuPages.length - 1) { stuCurrentPage++; updateStuMangaPage(); } });
+updateStuMangaPage();
 
 /* MANGÁ ORIGINAL — ILUSTRAÇÕES SVG EMBUTIDAS NO PRÓPRIO HTML */
 
