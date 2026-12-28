@@ -7,19 +7,21 @@
 
 <title>STU_BS2012 | Portal Gamer, Roblox, Mangás e Games</title>
 
-<meta name="description" content="Explore o portal gamer STU_BS2012: Roblox, Game Tips, STU Mangá, Game Center, YouTube Shorts e a história original Tokyo Zero.">
+<meta name="description" content="Portal oficial STU_BS2012: experiências Roblox, Game Tips, O Mundo Blox, Game Center, YouTube Shorts e a história original Tokyo Zero.">
 <meta name="theme-color" content="#39ff14">
-<meta name="robots" content="index, follow">\n
+<meta name="robots" content="index, follow">
+
 <link rel="canonical" href="https://tokyo-pages.pages.dev/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="STU_BS2012">
 <meta property="og:title" content="STU_BS2012 | Portal Gamer">
-<meta property="og:description" content="Roblox, Game Tips, STU Mangá, Game Center, YouTube Shorts e o universo Tokyo Zero.">
+<meta property="og:description" content="Experiências Roblox, Game Tips, O Mundo Blox, Game Center, YouTube Shorts e Tokyo Zero.">
 <meta property="og:url" content="https://tokyo-pages.pages.dev/">
-<meta name="twitter:card" content="summary">
+
+<meta name="twitter:url" content="https://tokyo-pages.pages.dev/">
 <meta name="twitter:title" content="STU_BS2012 | Portal Gamer">
-<meta name="twitter:description" content="Explore o portal gamer STU_BS2012: Roblox, mangá, jogos, vídeos e histórias originais.">
+<meta name="twitter:description" content="Conheça o portal STU_BS2012: Roblox, Game Tips, O Mundo Blox, Game Center, vídeos e Tokyo Zero.">
 <meta name="color-scheme" content="dark">
 <script type="application/ld+json">
 {
@@ -28,7 +30,8 @@
   "name": "STU_BS2012",
   "url": "https://tokyo-pages.pages.dev/",
   "inLanguage": "pt-BR",
-  "description": "Portal gamer STU_BS2012 com Roblox, Game Tips, STU Mangá, Game Center, YouTube Shorts e Tokyo Zero."
+  "description": "Portal STU_BS2012 com experiências Roblox, Game Tips, O Mundo Blox, Game Center, YouTube Shorts e Tokyo Zero.",
+  "image": "https://tokyo-pages.pages.dev/og-stu-bs2012.jpg"
 }
 </script>
 
@@ -1266,7 +1269,8 @@ footer { border-top: 2px solid #39ff14; }
     transition-duration: .01ms !important; scroll-behavior: auto !important;
   }
 }
-\n
+
+
 .tips-filters {
   display: flex; flex-wrap: wrap; gap: 9px; margin: -12px 0 24px;
 }
@@ -1296,7 +1300,8 @@ footer { border-top: 2px solid #39ff14; }
 @media (max-width: 680px) {
   #mainNav { top: 68px; }
 }
-\n
+
+
 /* Cenário blocado sutil para o leitor do STU Mangá */
 .stu-reader-stage {
   position: relative;
@@ -1319,10 +1324,97 @@ footer { border-top: 2px solid #39ff14; }
   clip-path: polygon(0 28%, 14% 28%, 14% 0, 31% 0, 31% 40%, 49% 40%, 49% 10%, 70% 10%, 70% 0, 88% 0, 88% 35%, 100% 35%, 100% 100%, 0 100%);
   pointer-events: none;
 }
-\n</style>
+
+
+/* LEITOR O MUNDO BLOX — cenários blocados que mudam a cada página */
+.stu-reader-art {
+  isolation: isolate;
+  background-color: #102015;
+  background-image:
+    linear-gradient(rgba(190,255,170,.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(190,255,170,.07) 1px, transparent 1px),
+    linear-gradient(180deg, #173b36 0%, #14251e 62%, #101810 100%);
+  background-size: 34px 34px, 34px 34px, cover;
+  transition: background .25s ease;
+}
+.stu-reader-art::before {
+  content: ""; position: absolute; z-index: 0; left: 0; right: 0; bottom: 0;
+  height: 35%;
+  background:
+    linear-gradient(90deg, #1d4727 0 16%, transparent 16% 19%, #285c2c 19% 43%, transparent 43% 48%, #1b4827 48% 72%, transparent 72% 77%, #2d6031 77%),
+    linear-gradient(#3d7937, #18351e);
+  clip-path: polygon(0 28%, 13% 28%, 13% 0, 29% 0, 29% 36%, 47% 36%, 47% 12%, 68% 12%, 68% 0, 86% 0, 86% 32%, 100% 32%, 100% 100%, 0 100%);
+  border-top: 5px solid rgba(147,255,110,.42);
+}
+.stu-reader-art::after {
+  content: ""; position: absolute; z-index: 0; width: 112px; height: 112px;
+  top: 16%; right: 12%; border: 8px solid rgba(57,255,20,.72);
+  box-shadow: 0 0 28px rgba(57,255,20,.38), inset 0 0 24px rgba(57,255,20,.22);
+  transform: rotate(45deg); opacity: .8;
+}
+.stu-world-cubes { position:absolute; inset:0; z-index:0; pointer-events:none; }
+.stu-world-cubes i { position:absolute; display:block; width:38px; height:38px; background:#326d39; border:3px solid #142b1a; box-shadow:inset 0 0 0 5px rgba(137,255,102,.12); }
+.stu-world-cubes i:nth-child(1){left:8%;bottom:34%;}
+.stu-world-cubes i:nth-child(2){left:17%;bottom:34%;background:#477e3e;}
+.stu-world-cubes i:nth-child(3){right:8%;bottom:34%;}
+.stu-world-cubes i:nth-child(4){right:17%;bottom:34%;background:#477e3e;}
+.stu-world-cubes i:nth-child(5){left:10%;bottom:calc(34% + 38px);background:#477e3e;}
+.stu-world-cubes i:nth-child(6){right:10%;bottom:calc(34% + 38px);background:#477e3e;}
+.stu-reader-art img { z-index:2; width:100%; height:390px; object-fit:contain; object-position:center bottom; }
+.stu-reader-art[data-scene="1"] { background-image:linear-gradient(rgba(0,0,0,.1),rgba(0,0,0,.1)),linear-gradient(180deg,#0b352c,#0a1712 75%); }
+.stu-reader-art[data-scene="1"]::after { width:150px;height:95px;top:15%;right:10%;border:5px solid #39ff14;border-radius:8px;transform:none;background:repeating-linear-gradient(0deg,transparent 0 17px,rgba(57,255,20,.24) 17px 19px); }
+.stu-reader-art[data-scene="2"] { background-image:linear-gradient(180deg,#102b3b,#080d18 72%); }
+.stu-reader-art[data-scene="2"]::after { width:150px;height:150px;top:12%;right:10%;border:12px solid #39ff14;border-radius:50%;transform:none;box-shadow:0 0 35px #39ff14,inset 0 0 35px rgba(57,255,20,.5); }
+.stu-reader-art[data-scene="3"] { background-image:linear-gradient(180deg,#0c1024,#090b10 72%); }
+.stu-reader-art[data-scene="3"]::after { width:100px;height:145px;top:13%;right:14%;border:0;border-radius:48% 48% 10% 10%;transform:none;background:#050609;box-shadow:0 0 25px rgba(57,255,20,.4); }
+.stu-reader-dialogue { position:relative; }
+.stu-reader-dialogue::before { content:""; position:absolute; left:-18px; top:28px; width:0;height:0;border-top:13px solid transparent;border-bottom:13px solid transparent;border-right:18px solid #eff5ed; }
+@media(max-width:680px) {
+  .stu-reader-art::after { width:82px;height:82px;right:8%;top:10%; }
+  .stu-reader-art[data-scene="1"]::after { width:115px;height:72px; }
+  .stu-reader-art[data-scene="2"]::after { width:100px;height:100px; }
+  .stu-reader-art[data-scene="3"]::after { width:68px;height:105px; }
+  .stu-reader-dialogue::before { left:24px;top:-18px;border-left:13px solid transparent;border-right:13px solid transparent;border-bottom:18px solid #eff5ed;border-top:0; }
+}
+
+
+/* AJUSTES DA REVISÃO FINAL */
+.quick-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.roblox-catalog-heading { margin-top: 34px; margin-bottom: 14px; }
+.roblox-catalog-heading p { color: #bdbdbd; font-size: 13px; margin-top: 6px; }
+.roblox-experiences { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.roblox-experiences .feature-card { display: flex; flex-direction: column; align-items: flex-start; }
+.game-link { display: inline-flex; margin-top: auto; padding-top: 18px; color: var(--red-light); font-size: 10px; font-weight: 900; letter-spacing: .5px; }
+.game-link:hover { color: #fff; }
+.community-box { grid-template-columns: 1fr; }
+.community-socials { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.community-socials .btn { min-width: 190px; }
+@media (max-width: 1100px) {
+  .quick-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .roblox-experiences { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .quick-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .roblox-experiences { grid-template-columns: 1fr; }
+  .community-box { padding: 26px 20px; }
+  .community-socials { flex-direction: column; }
+  .community-socials .btn { width: 100%; }
+}
+
+</style>
+<meta property="og:image" content="https://tokyo-pages.pages.dev/og-stu-bs2012.jpg">
+<meta property="og:image:secure_url" content="https://tokyo-pages.pages.dev/og-stu-bs2012.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Logo STU_BS2012 com personagem gamer e identidade preta e verde neon">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tokyo-pages.pages.dev/og-stu-bs2012.jpg">
+<meta name="twitter:image:alt" content="Logo STU_BS2012 com personagem gamer e identidade preta e verde neon">
 </head>
 
-<body>\n<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
 <!-- CONFIGURAÇÕES: EDITE OS LINKS AQUI -->
 <script>
@@ -1389,6 +1481,7 @@ const TOKYO_CONFIG = {
     <div class="hero-actions">
       <a href="#roblox" class="btn">EXPLORAR ROBLOX →</a>
       <a href="#manga" class="btn btn-outline">CONHECER TOKYO ZERO</a>
+      <a href="#youtube" class="btn btn-outline">ASSISTIR SHORT →</a>
     </div>
 
     <div class="hero-bottom">
@@ -1405,34 +1498,14 @@ const TOKYO_CONFIG = {
 
 <!-- ATALHOS -->
 
-<section class="quick-links">
+<section class="quick-links" aria-label="Atalhos do portal">
   <div class="container quick-grid">
-
-    <a class="quick-item" href="#roblox">
-      <strong>01 / ROBLOX</strong>
-      <span>Meu universo de jogos</span>
-    </a>
-
-    <a class="quick-item" href="#dicas">
-      <strong>02 / GAME TIPS</strong>
-      <span>Dicas e descobertas</span>
-    </a>
-
-    <a class="quick-item" href="#youtube">
-      <strong>03 / YOUTUBE</strong>
-      <span>Minhas aventuras</span>
-    </a>
-
-    <a class="quick-item" href="#manga">
-      <strong>04 / MANGÁ</strong>
-      <span>Uma história original</span>
-    </a>
-
-    <a class="quick-item" href="#game-center">
-      <strong>05 / GAME CENTER</strong>
-      <span>Catálogo de jogos</span>
-    </a>
-
+    <a class="quick-item" href="#roblox"><strong>01 / ROBLOX</strong><span>Experiências e perfil</span></a>
+    <a class="quick-item" href="#dicas"><strong>02 / GAME TIPS</strong><span>Dicas para jogar melhor</span></a>
+    <a class="quick-item" href="#stu-manga"><strong>03 / STU MANGÁ</strong><span>O Mundo Blox</span></a>
+    <a class="quick-item" href="#game-center"><strong>04 / GAME CENTER</strong><span>Catálogo do portal</span></a>
+    <a class="quick-item" href="#youtube"><strong>05 / YOUTUBE</strong><span>Vídeos e Shorts</span></a>
+    <a class="quick-item" href="#manga"><strong>06 / TOKYO ZERO</strong><span>História independente</span></a>
   </div>
 </section>
 
@@ -1446,7 +1519,7 @@ const TOKYO_CONFIG = {
       <h2>UNIVERSO <span class="red">ROBLOX</span></h2>
       <p>
         Aventuras, experiências, desafios e descobertas.
-        O Roblox é um dos grandes espaços de diversão do Tokyo Games.
+        O Roblox é um dos espaços de jogos e descobertas do universo STU_BS2012.
       </p>
     </div>
 
@@ -1487,35 +1560,36 @@ const TOKYO_CONFIG = {
 
     </div>
 
-    <div class="feature-grid">
+    <div class="roblox-catalog-heading">
+      <span class="eyebrow">EXPERIÊNCIAS REAIS • LINKS OFICIAIS</span>
+      <p>Algumas experiências disponíveis no Roblox. Cada botão abre a página correspondente dentro da plataforma.</p>
+    </div>
 
+    <div class="feature-grid roblox-experiences">
       <article class="feature-card">
-        <span class="feature-number">01 / EXPERIÊNCIAS</span>
-        <h3>Jogos e aventuras</h3>
-        <p>
-          Área preparada para apresentar experiências reais do Roblox.
-          Os jogos serão adicionados aqui quando seus nomes, imagens e links forem confirmados.
-        </p>
+        <span class="feature-number">ROLEPLAY • CIDADE</span>
+        <h3>Brookhaven RP</h3>
+        <p>Explore uma cidade aberta, casas, veículos e possibilidades de interpretação de personagens.</p>
+        <a class="game-link" href="https://www.roblox.com/games/4924922222/Brookhaven-RP" target="_blank" rel="noopener noreferrer">ABRIR NO ROBLOX →</a>
       </article>
-
       <article class="feature-card">
-        <span class="feature-number">02 / DESCOBERTAS</span>
-        <h3>Jogos favoritos</h3>
-        <p>
-          Espaço reservado para jogos favoritos e novidades.
-          Nenhuma experiência é listada como disponível sem cadastro e link verificado.
-        </p>
+        <span class="feature-number">SIMULAÇÃO • PETS</span>
+        <h3>Adopt Me!</h3>
+        <p>Cuide de animais virtuais, explore o mundo e personalize sua experiência.</p>
+        <a class="game-link" href="https://www.roblox.com/games/0920587237/Adopt-Me" target="_blank" rel="noopener noreferrer">ABRIR NO ROBLOX →</a>
       </article>
-
       <article class="feature-card">
-        <span class="feature-number">03 / NOVIDADES</span>
-        <h3>Novas aventuras</h3>
-        <p>
-          Área de atualizações futuras. As publicações serão incluídas
-          somente quando houver informações e referências reais.
-        </p>
+        <span class="feature-number">MODA • CRIATIVIDADE</span>
+        <h3>Dress To Impress</h3>
+        <p>Monte combinações de roupas e apresente seu visual na passarela.</p>
+        <a class="game-link" href="https://www.roblox.com/games/15101393044/Dress-To-Impress" target="_blank" rel="noopener noreferrer">ABRIR NO ROBLOX →</a>
       </article>
-
+      <article class="feature-card">
+        <span class="feature-number">ESPORTE • VÔLEI</span>
+        <h3>Volleyball Legends</h3>
+        <p>Participe de partidas de vôlei em equipe e pratique diferentes jogadas.</p>
+        <a class="game-link" href="https://www.roblox.com/games/73956553001240/Volleyball-Legends" target="_blank" rel="noopener noreferrer">ABRIR NO ROBLOX →</a>
+      </article>
     </div>
 
   </div>
@@ -1542,66 +1616,30 @@ const TOKYO_CONFIG = {
   <button type="button" class="tips-filter" data-filter="seguranca" aria-pressed="false">SEGURANÇA</button>
 </div>
 <div class="tips-grid">
-
       <article class="tip-card" data-category="roblox">
-        <div class="tip-image">
-          <img
-            src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=800&q=80"
-            alt="Controle de videogame"
-            loading="lazy">
-        </div>
-        <div class="tip-content">
-          <span class="tip-category">ROBLOX</span>
-          <h3>Explore antes de começar</h3>
-          <p>
-            Observe o mapa, conheça os objetivos e entenda
-            as regras antes de iniciar uma experiência.
-          </p>
-          <span class="tip-label">DICA PARA INICIANTES</span>
-        </div>
+        <div class="tip-image"><img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=800&q=80" alt="Controle de videogame" loading="lazy"></div>
+        <div class="tip-content"><span class="tip-category">BROOKHAVEN RP</span><h3>Explore antes de começar seu roleplay</h3><p>Conheça os locais do mapa e escolha um papel para manter a história organizada com os outros participantes.</p><span class="tip-label">EXPLORAÇÃO</span></div>
       </article>
-
+      <article class="tip-card" data-category="roblox">
+        <div class="tip-image"><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=80" alt="Ambiente gamer" loading="lazy"></div>
+        <div class="tip-content"><span class="tip-category">ADOPT ME!</span><h3>Conheça as atividades do jogo</h3><p>Explore os espaços e entenda como funcionam os cuidados com os pets antes de participar de trocas. Nunca compartilhe dados da conta.</p><span class="tip-label">JOGAR COM ATENÇÃO</span></div>
+      </article>
       <article class="tip-card" data-category="estrategia">
-        <div class="tip-image">
-          <img
-            src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=80"
-            alt="Ambiente gamer"
-            loading="lazy">
-        </div>
-        <div class="tip-content">
-          <span class="tip-category">ESTRATÉGIA</span>
-          <h3>Aprenda com cada partida</h3>
-          <p>
-            Analise o que funcionou, identifique dificuldades
-            e experimente novas maneiras de jogar.
-          </p>
-          <span class="tip-label">EVOLUÇÃO NO JOGO</span>
-        </div>
+        <div class="tip-image"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" alt="Computadores e tecnologia gamer" loading="lazy"></div>
+        <div class="tip-content"><span class="tip-category">DRESS TO IMPRESS</span><h3>Planeje o visual pelo tema</h3><p>Leia o tema da rodada, escolha uma ideia central e confira o resultado antes de finalizar o visual.</p><span class="tip-label">CRIATIVIDADE</span></div>
       </article>
-
+      <article class="tip-card" data-category="estrategia">
+        <div class="tip-image"><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=80" alt="Quadra esportiva" loading="lazy"></div>
+        <div class="tip-content"><span class="tip-category">VOLLEYBALL LEGENDS</span><h3>Coordene as jogadas em equipe</h3><p>Observe a posição dos colegas e pratique recepção, levantamento e bloqueio para melhorar a comunicação durante a partida.</p><span class="tip-label">TRABALHO EM EQUIPE</span></div>
+      </article>
       <article class="tip-card" data-category="seguranca">
-        <div class="tip-image">
-          <img
-            src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80"
-            alt="Computadores e tecnologia gamer"
-            loading="lazy">
-        </div>
-        <div class="tip-content">
-          <span class="tip-category">SEGURANÇA</span>
-          <h3>Proteja sua conta</h3>
-          <p>
-            Use uma senha forte, não compartilhe seus dados
-            e evite links suspeitos que prometem recompensas.
-          </p>
-          <span class="tip-label">JOGAR COM SEGURANÇA</span>
-        </div>
+        <div class="tip-image"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" alt="Símbolo digital de segurança" loading="lazy"></div>
+        <div class="tip-content"><span class="tip-category">SEGURANÇA</span><h3>Proteja sua conta Roblox</h3><p>Use uma senha exclusiva, ative as opções de segurança disponíveis e desconfie de links que prometem itens ou recompensas.</p><span class="tip-label">SEGURANÇA DIGITAL</span></div>
       </article>
-
     </div>
 
     <p style="color:#888;font-size:11px;margin-top:22px;">
-      Dicas gerais de orientação. Informações específicas de cada jogo
-      deverão ser verificadas antes da publicação.
+      Dicas editoriais do portal. Consulte sempre as informações e regras exibidas dentro de cada experiência.
     </p>
 
   </div>
@@ -1702,15 +1740,16 @@ const TOKYO_CONFIG = {
     </div>
 
     <div class="stu-reader" id="stuMangaReader">
-      <div class="reader-heading">
+      <div class="reader-heading" aria-live="polite">
         <span class="eyebrow">O MUNDO BLOX</span>
         <h3 id="stuPageTitle">PÁGINA 01 — O SPAWN</h3>
         <p id="stuPageText">Tudo parecia normal… até o chão começar a desaparecer.</p>
       </div>
       <div class="stu-reader-stage">
-        <div class="stu-reader-art">
-          <img id="stuReaderCharacter" alt="Personagem STU_BS2012 na história O Mundo Blox" loading="lazy">
-          <div class="stu-reader-glow"></div>
+        <div class="stu-reader-art" id="stuReaderArt" data-scene="0" role="img" aria-label="Cenário blocado do capítulo O Mundo Blox, com o personagem oficial STU_BS2012">
+          <div class="stu-world-cubes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="stu-reader-glow" aria-hidden="true"></div>
+          <img id="stuReaderCharacter" alt="Personagem oficial STU_BS2012 no cenário da história O Mundo Blox" loading="lazy" decoding="async">
         </div>
         <div class="stu-reader-dialogue" id="stuPageDialogue">STU: Ué… onde foi parar o mapa?</div>
       </div>
@@ -1719,7 +1758,7 @@ const TOKYO_CONFIG = {
         <span id="stuPageCounter" style="font-size:12px;color:#aaa;">Página 1 de 4</span>
         <button id="stuNextPage" type="button">PRÓXIMA →</button>
       </div>
-      <p class="reader-notice">História original e fictícia. Personagens e acontecimentos desta série pertencem ao universo criativo STU_BS2012.</p>
+      <p class="reader-notice">Use os botões para avançar ou voltar. História original e fictícia do universo STU_BS2012.</p>
     </div>
   </div>
 </section>
@@ -1831,103 +1870,38 @@ const TOKYO_CONFIG = {
 
 </section>
 
-<!-- COMUNIDADE -->
-
+<!-- COMUNIDADE / REDES OFICIAIS -->
 <section class="section community-section" id="comunidade">
-
   <div class="container">
-
     <div class="community-box">
-
       <div>
-
-        <span class="eyebrow">FAÇA PARTE DO UNIVERSO</span>
-
+        <span class="eyebrow">ACOMPANHE AS PUBLICAÇÕES</span>
         <h2>STU_BS2012 COMMUNITY</h2>
-
-        <p>
-          Um grupo exclusivo para quem curte games, Roblox, mangás
-          e novidades. O convite oficial será publicado aqui quando
-          a comunidade estiver pronta e com regras de segurança definidas.
-        </p>
-
-        <p class="community-warning">
-          Comunidade sujeita às regras de convivência.
-          Respeito e segurança em primeiro lugar.
-          Participação de jovens com regras claras, privacidade e supervisão responsável.
-          Não compartilhe telefone, endereço, senha ou dados pessoais no grupo.
-        </p>
-
+        <p>Este é o espaço para acompanhar as novidades do universo STU_BS2012. Use somente os perfis oficiais abaixo para encontrar publicações e atualizações.</p>
+        <p class="community-warning">Não compartilhe senhas, telefone, endereço ou outros dados pessoais em comentários, mensagens ou grupos.</p>
       </div>
-
-      <div>
-        <span class="btn btn-outline" aria-label="Grupo WhatsApp em preparação">
-          GRUPO WHATSAPP — EM BREVE
-        </span>
+      <div class="community-socials" aria-label="Perfis oficiais STU_BS2012">
+        <a class="btn" data-link="instagram" href="https://www.instagram.com/stu_bs2012/" target="_blank" rel="noopener noreferrer">INSTAGRAM OFICIAL ↗</a>
+        <a class="btn btn-outline" data-link="youtube" href="https://www.youtube.com/@STU_BS2012" target="_blank" rel="noopener noreferrer">YOUTUBE OFICIAL ↗</a>
+        <a class="btn btn-outline" data-link="roblox" href="https://www.roblox.com/users/profile?username=cauapremion2020" target="_blank" rel="noopener noreferrer">PERFIL ROBLOX ↗</a>
       </div>
-
     </div>
-
   </div>
-
 </section>
 
-<!-- SOBRE CAUÃ -->
+<!-- SOBRE O PROJETO -->
 
 <section class="section about-section" id="sobre">
-
   <div class="container about-grid">
-
-    <div class="about-visual"
-      role="img"
-      aria-label="Céu estrelado representando imaginação e criatividade">
-    </div>
-
+    <div class="about-visual" role="img" aria-label="Cenário digital estrelado que representa criatividade e imaginação"></div>
     <div class="about-text">
-
-      <span class="eyebrow">POR TRÁS DO STU_BS2012</span>
-
-      <h2>PRAZER, EU SOU O <span class="red">CAUÃ!</span></h2>
-
-      <p>
-        Sou apaixonado por games, Roblox, tecnologia,
-        programação, criação de sites, vídeos, mangás
-        e tudo que envolve imaginação.
-      </p>
-
-      <p>
-        Minha trajetória teve desafios, mas aprendi que
-        eles não precisam definir o nosso futuro.
-        Transformei dificuldades em motivação e encontrei
-        na criatividade uma maneira de expressar minhas ideias.
-      </p>
-
-      <p>
-        Mesmo ainda jovem, já desenvolvi mais de 30 projetos
-        digitais. E continuo aprendendo, experimentando
-        e criando coisas novas.
-      </p>
-
-      <p><strong>Aqui, a imaginação não tem limites!</strong></p>
-
-      <div class="about-stats">
-
-        <div class="stat">
-          <strong>30+</strong>
-          <span>PROJETOS DIGITAIS</span>
-        </div>
-
-        <div class="stat">
-          <strong>∞</strong>
-          <span>IDEIAS PARA EXPLORAR</span>
-        </div>
-
-      </div>
-
+      <span class="eyebrow">SOBRE O PROJETO</span>
+      <h2>O UNIVERSO <span class="red">STU_BS2012</span></h2>
+      <p>STU_BS2012 reúne games, Roblox, vídeos, histórias originais e experiências criativas em um único portal.</p>
+      <p>O projeto combina exploração, entretenimento e criação digital, com espaço para novas publicações e conteúdos próprios.</p>
+      <p><strong>JOGAR • CRIAR • IMAGINAR.</strong></p>
     </div>
-
   </div>
-
 </section>
 
 </main>
@@ -1942,9 +1916,7 @@ const TOKYO_CONFIG = {
       stu_<span>bs2012</span>
     </div>
 
-    <p>POR CAUÃ</p>
-
-    <p>JOGAR • CRIAR • IMAGINAR</p>
+    <p>PORTAL OFICIAL • JOGAR • CRIAR • IMAGINAR</p>
 
     <nav class="footer-links" aria-label="Navegação do rodapé">
 <a href="#inicio">INÍCIO</a>
@@ -1955,11 +1927,12 @@ const TOKYO_CONFIG = {
 <a href="#youtube">YOUTUBE / SHORTS</a>
 <a href="#manga">TOKYO ZERO</a>
 <a href="#comunidade">COMUNIDADE</a>
+<a href="#sobre">SOBRE</a>
+<a href="https://www.instagram.com/stu_bs2012/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
 </nav>
 
     <small>
-      © 2026 STU_BS2012 — Criado com imaginação por Cauã.
-      Todos os direitos reservados.
+      © 2026 STU_BS2012 — Todos os direitos reservados.
     </small>
 
   </div>
@@ -2055,6 +2028,7 @@ document.querySelectorAll("[data-link]").forEach(link => {
 const officialStuCharacter = document.querySelector(".hero-art img");
 const stuMangaCharacter = document.getElementById("stuMangaCharacter");
 const stuReaderCharacter = document.getElementById("stuReaderCharacter");
+const stuReaderArt = document.getElementById("stuReaderArt");
 if (officialStuCharacter && stuMangaCharacter && stuReaderCharacter) {
   stuMangaCharacter.src = officialStuCharacter.currentSrc || officialStuCharacter.src;
   stuReaderCharacter.src = officialStuCharacter.currentSrc || officialStuCharacter.src;
@@ -2078,11 +2052,20 @@ function updateStuMangaPage() {
   stuText.textContent = page.text;
   stuDialogue.textContent = page.dialogue;
   stuCounter.textContent = `Página ${stuCurrentPage + 1} de ${stuPages.length}`;
+  if (stuReaderArt) stuReaderArt.dataset.scene = String(stuCurrentPage);
   stuPrev.disabled = stuCurrentPage === 0;
   stuNext.disabled = stuCurrentPage === stuPages.length - 1;
 }
 stuPrev.addEventListener("click", () => { if (stuCurrentPage > 0) { stuCurrentPage--; updateStuMangaPage(); } });
 stuNext.addEventListener("click", () => { if (stuCurrentPage < stuPages.length - 1) { stuCurrentPage++; updateStuMangaPage(); } });
+document.addEventListener("keydown", event => {
+  const reader = document.getElementById("stuMangaReader");
+  const active = document.activeElement;
+  const typing = active && /INPUT|TEXTAREA|SELECT/.test(active.tagName);
+  if (!reader || !reader.contains(active) || typing) return;
+  if (event.key === "ArrowRight" && stuCurrentPage < stuPages.length - 1) { stuCurrentPage++; updateStuMangaPage(); }
+  if (event.key === "ArrowLeft" && stuCurrentPage > 0) { stuCurrentPage--; updateStuMangaPage(); }
+});
 updateStuMangaPage();
 
 /* MANGÁ ORIGINAL — ILUSTRAÇÕES SVG EMBUTIDAS NO PRÓPRIO HTML */
@@ -2093,7 +2076,7 @@ const mangaScenes = [
   {title:"OS INTRUSOS", caption:"Página 3 — Um visitante de aparência humana revela olhos que não pertencem a este mundo.", sky:"#15241f", glow:"#78d8c0", text:"ELES APRENDERAM A PARECER HUMANOS.", speech:"Estranho: Vocês chegaram tarde.", mode:2},
   {title:"TOKYO ZERO", caption:"Página 4 — Kaito e Hana atravessam o portal e chegam a uma cidade entre dimensões.", sky:"#17152f", glow:"#e50920", text:"DO OUTRO LADO, A CIDADE RESPIRAVA.", speech:"Kaito: Isso não é a nossa Tóquio!", mode:3},
   {title:"A CONSPIRAÇÃO", caption:"Página 5 — Um arquivo revela o Projeto Serpente: uma aliança fictícia entre visitantes estelares e infiltrados.", sky:"#251616", glow:"#f0b34a", text:"PROJETO SERPENTE — ARQUIVO 001.", speech:"Hana: Eles querem abrir o céu!", mode:4},
-  {title:"O ARconte", caption:"Página 6 — Uma transmissão interrompe a fuga. O líder da operação sabe o nome de Kaito.", sky:"#080d19", glow:"#e50920", text:"KAITO... NÓS ESTÁVAMOS À SUA ESPERA.", speech:"Voz desconhecida: O portal foi apenas o começo.", mode:5}
+  {title:"O ARCONTE", caption:"Página 6 — Uma transmissão interrompe a fuga. O líder da operação sabe o nome de Kaito.", sky:"#080d19", glow:"#e50920", text:"KAITO... NÓS ESTÁVAMOS À SUA ESPERA.", speech:"Voz desconhecida: O portal foi apenas o começo.", mode:5}
 ];
 
 function svgData(svg) {
